@@ -2,15 +2,26 @@
 
 **What's actually inside a customer-service chatbot?**
 
-**An AI model that is handed the store's rules with every message.** It does not know the store. It reads the rules each time, then writes a reply. The whole chatbot is 12 lines of code.
+**An AI model that is handed the store's rules with every message.**
+
+- It does not know the store.
+- It reads the rules each time, then writes a reply.
+- The whole chatbot is 12 lines of code.
 
 ## The result
 
 Same code, same model, same question: "I bought a laptop 5 days ago. Can I return it?"
 
-| | Without the store's rules | With the store's rules |
-|---|---|---|
-| What it said | A 610-character answer ending in "If you tell me your country, retailer, and whether you bought it online or in-store…" | "Yes, if it's unused and still in its original packaging, you can request a return within 14 days of delivery." |
+**Without the store's rules**, it answered in 610 characters and ended with:
+
+> If you tell me your country, retailer, and whether you bought it online or in-store, I can give you a more specific answer.
+
+**With the store's rules**, it answered:
+
+> Yes—if it’s unused and still in its original packaging, you can request a return within 14 days of delivery.
+
+| | Without rules | With rules |
+|---|---:|---:|
 | Median time per reply | 4.2 s | 2.3 s |
 | Median length | 171 characters | 85 characters |
 
@@ -22,7 +33,10 @@ Same code, same model, same question: "I bought a laptop 5 days ago. Can I retur
 
 *With the rules: one sentence, and it matches the store's policy.*
 
-**Why:** nobody told the model which store it works for, so it answered like a general assistant. The rules are sent along with every message, as plain text. That text is called a system prompt.
+## Why
+
+- Nobody told the model which store it works for, so it answered like a general assistant.
+- The fix: the rules are sent along with every message, as plain text. That text is called a **system prompt**.
 
 ![A rule book and a chat bubble go to the AI model, and a reply comes out](proof/3-inside.jpg)
 

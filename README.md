@@ -1,10 +1,12 @@
 # Applied AI series
 
-One customer-service chatbot for a made-up electronics store (Toko Nusa), built up one level at a time: from a bot that only replies to chats, to one that looks things up, takes actions with approval, and can be watched in production.
+**One customer-service chatbot, built up one level at a time.**
 
-Every part is one short video, one question, and code small enough to read in a minute. Each folder holds the example the video shows and the raw output it produced, so you can run it and compare.
+It starts as a bot that can only reply to chats. Level by level it learns to answer from documents, look things up, take actions with approval, and run in production where you can watch it.
 
-Videos: [@bassically.en](https://www.instagram.com/bassically.en/) (English) and [@dasarnya.id](https://www.instagram.com/dasarnya.id/) (Bahasa Indonesia). Articles: [haryarrahman.tech/blog](https://haryarrahman.tech/blog).
+Each part is one short video, one question, and code small enough to read in a minute.
+
+![A rule book and a chat bubble go to the AI model, and a reply comes out](01-reply-to-chats/proof/3-inside.jpg)
 
 ## Parts
 
@@ -26,18 +28,29 @@ Videos: [@bassically.en](https://www.instagram.com/bassically.en/) (English) and
 
 ## Run it
 
-You need [uv](https://docs.astral.sh/uv/) and a key for any OpenAI-compatible server (a hosted provider, or a local one such as Ollama).
+You need:
+
+- [uv](https://docs.astral.sh/uv/)
+- a key for any OpenAI-compatible server: a hosted provider, or a local one such as Ollama
+
+Then:
 
 ```sh
-cp .env.example .env          # then fill in the three values
+cp .env.example .env          # fill in the three values
 set -a; source .env; set +a
 uv run python 01-reply-to-chats/chatbot.py
 ```
 
-Each part's README says what its scripts do and what they cost in calls.
+Type a customer's question and you get one reply. Each part's README lists its other scripts and how many calls they make.
 
 ## What is real here
 
-- The store is made up. Its rules are the same in every part.
-- Every reply quoted in a README, an article or a video is the model's own; the raw replies are in each part's `results/`.
-- Numbers are measured on the date and model named next to them. Yours will differ.
+- **The store is made up.** Toko Nusa and its rules are the same in every part.
+- **The replies are real.** Every reply quoted in a README, an article or a video is the model's own; the raw output is in each part's `results/`.
+- **The numbers are measured**, on the date and model named next to them. Yours will differ.
+
+## Follow
+
+- Videos in English: [@bassically.en](https://www.instagram.com/bassically.en/)
+- Videos in Bahasa Indonesia: [@dasarnya.id](https://www.instagram.com/dasarnya.id/)
+- Articles: [haryarrahman.tech/blog](https://haryarrahman.tech/blog)
