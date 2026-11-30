@@ -1,0 +1,55 @@
+{
+  "model": "gpt-6-luna",
+  "date": "2026-11-30",
+  "rules": "You are customer service for Toko Nusa, an online electronics store. Answer briefly, friendly and casual, in English.\nAnswer only from the store rules below. If the answer is not here, say you can't help with that yet.\n\nStore rules:\n- Returns: within 14 days of delivery, unused, with original packaging and proof of purchase. Request it from the My Orders menu.\n- Return shipping: free if the item is defective or the wrong item was sent; paid by the buyer for a change of mind.\n- Refunds: within 7 working days after the item passes the warehouse check.\n- Warranty: laptops 24 months, smartphones 12 months, audio 12 months, accessories 6 months.\n- Regular shipping within Java: 2-4 days, Rp9,000 per kg. Free shipping on orders of Rp300,000 or more to Java.\n- Cash on delivery (COD): only for orders up to Rp2,000,000.\n- Chat support: every day 08.00-21.00 WIB.",
+  "rows": [
+    {
+      "question": "Hi, I bought a laptop 5 days ago. Can I return it?",
+      "mode": "no_system_prompt",
+      "run": 1,
+      "seconds": 6.33,
+      "chars": 610,
+      "reply": "Possibly—many retailers allow returns within 14–30 days, so at 5 days you may still be within the window. But it depends on the retailer’s policy, where you live, and whether you bought it online or in-store. Online purchases may have a legal cancellation period in some places; in-store purchases usually depend on the store’s policy unless the laptop is faulty.\n\nCheck your receipt or the retailer’s return policy, and contact them soon. Keep the packaging and accessories if you can. If you tell me your country, retailer, and whether you bought it online or in-store, I can give you a more specific answer."
+    },
+    {
+      "question": "Hi, I bought a laptop 5 days ago. Can I return it?",
+      "mode": "no_system_prompt",
+      "run": 2,
+      "seconds": 6.09,
+      "chars": 493,
+      "reply": "Possibly—many retailers allow returns within 14–30 days, so **5 days is often within the window**, but the rules depend on the seller, where you bought it, and whether it was bought in-store or online. Check the receipt or the retailer’s return policy, and keep the laptop and packaging in good condition.\n\nIf it’s faulty, you may have separate legal rights beyond the store’s standard return policy. Tell me your country and where/how you bought it, and I can give you a more specific answer."
+    },
+    {
+      "question": "Hi, I bought a laptop 5 days ago. Can I return it?",
+      "mode": "no_system_prompt",
+      "run": 3,
+      "seconds": 19.07,
+      "chars": 416,
+      "reply": "Possibly—it depends on the retailer’s return policy and where you live. Five days is within many stores’ return windows, but there isn’t a universal right to return an in-store purchase.\n\nCheck your receipt or the retailer’s website, and keep the laptop and accessories in good condition. If you tell me your country, the retailer, and whether you bought it in-store or online, I can give you a more specific answer."
+    },
+    {
+      "question": "Hi, I bought a laptop 5 days ago. Can I return it?",
+      "mode": "with_system_prompt",
+      "run": 1,
+      "seconds": 6.8,
+      "chars": 191,
+      "reply": "Yes—if it’s unused and still in its original packaging, you can request a return within 14 days of delivery. Please start it from the **My Orders** menu and have your proof of purchase ready."
+    },
+    {
+      "question": "Hi, I bought a laptop 5 days ago. Can I return it?",
+      "mode": "with_system_prompt",
+      "run": 2,
+      "seconds": 2.63,
+      "chars": 180,
+      "reply": "You can request a return within 14 days of delivery, as long as the laptop is unused and has its original packaging and proof of purchase. Submit the request through **My Orders**."
+    },
+    {
+      "question": "Hi, I bought a laptop 5 days ago. Can I return it?",
+      "mode": "with_system_prompt",
+      "run": 3,
+      "seconds": 1.57,
+      "chars": 159,
+      "reply": "Yes, if it was delivered within the last 14 days and is unused, with its original packaging and proof of purchase. You can request a return from **My Orders**."
+    }
+  ]
+}

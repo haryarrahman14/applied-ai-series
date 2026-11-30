@@ -1,0 +1,259 @@
+{
+  "model": "gpt-6-luna",
+  "date": "2026-11-30",
+  "runs_per_question": 3,
+  "summary": {
+    "no_system_prompt": {
+      "median_seconds": 4.24,
+      "median_chars": 171,
+      "calls": 15
+    },
+    "with_system_prompt": {
+      "median_seconds": 2.29,
+      "median_chars": 85,
+      "calls": 15
+    }
+  },
+  "rows": [
+    {
+      "question": "Kak, laptop yang gw beli 5 hari lalu bisa diretur ga?",
+      "mode": "no_system_prompt",
+      "run": 1,
+      "seconds": 7.6,
+      "chars": 645,
+      "reply": "Bisa jadi, Kak—tapi **nggak otomatis** cuma karena baru 5 hari. Tergantung beli di mana, kebijakan retur tokonya, dan alasannya.\n\n- **Barang rusak/cacat atau tidak sesuai pesanan:** biasanya ada jalur retur/tukar, tapi laporkan secepatnya.\n- **Berubah pikiran atau tidak cocok:** belum tentu bisa, kecuali kebijakan toko/platform mengizinkan.\n- **Garansi:** biasanya untuk perbaikan atau penggantian kalau ada masalah, bukan selalu pengembalian uang.\n\nJangan dipakai dulu kalau mau diajukan retur, simpan dus dan aksesori, lalu cek batas waktu serta syarat retur di struk atau aplikasi. Belinya di toko/platform mana, dan mau diretur karena apa?"
+    },
+    {
+      "question": "Kak, laptop yang gw beli 5 hari lalu bisa diretur ga?",
+      "mode": "no_system_prompt",
+      "run": 2,
+      "seconds": 10.32,
+      "chars": 765,
+      "reply": "Bisa atau nggaknya tergantung **beli di mana, alasan retur, dan kebijakan tokonya**. Karena baru 5 hari, **langsung ajukan sekarang**—jendela retur beberapa toko/platform bisa singkat.\n\n- **Beli online:** cek batas retur di aplikasi atau kebijakan toko; biasanya harus ajukan lewat kanal resmi.  \n- **Beli langsung di toko dan cuma berubah pikiran:** retur belum tentu diterima, tergantung kebijakan toko.  \n- **Laptop rusak, cacat, atau barangnya tidak sesuai:** dokumentasikan masalahnya dan hubungi penjual segera untuk minta solusi. Garansi juga bisa berlaku, tapi proses retur/refund dan klaim garansi belum tentu sama.\n\nSimpan dus, aksesori, bukti pembelian, dan jangan bongkar atau servis sendiri dulu. Belinya di toko/platform apa, dan mau retur karena apa?"
+    },
+    {
+      "question": "Kak, laptop yang gw beli 5 hari lalu bisa diretur ga?",
+      "mode": "no_system_prompt",
+      "run": 3,
+      "seconds": 27.26,
+      "chars": 616,
+      "reply": "Bisa jadi, tapi tergantung **tempat belinya dan alasan retur**.\n\n- **Kalau laptopnya cacat/rusak atau tidak sesuai pesanan:** segera hubungi toko atau marketplace—biasanya ada prosedur retur/penukaran dan masa pengajuan yang terbatas.\n- **Kalau cuma berubah pikiran:** toko belum tentu wajib menerima retur; cek kebijakan tokonya. Pembelian langsung di toko fisik biasanya tidak otomatis bisa diretur hanya karena baru 5 hari.\n- Simpan nota, dus, aksesori, dan bukti kondisi laptop. Jangan dibongkar atau diservis dulu sebelum menghubungi penjual.\n\nBelinya **online atau di toko langsung**, dan mau retur karena apa?"
+    },
+    {
+      "question": "Kak, laptop yang gw beli 5 hari lalu bisa diretur ga?",
+      "mode": "with_system_prompt",
+      "run": 1,
+      "seconds": 3.4,
+      "chars": 161,
+      "reply": "Bisa, Kak. Retur maksimal 14 hari sejak barang diterima, dengan syarat belum dipakai, kemasan asli dan bukti beli lengkap. Ajukan lewat menu **Pesanan Saya** ya."
+    },
+    {
+      "question": "Kak, laptop yang gw beli 5 hari lalu bisa diretur ga?",
+      "mode": "with_system_prompt",
+      "run": 2,
+      "seconds": 12.0,
+      "chars": 163,
+      "reply": "Bisa diajukan, Kak, selama laptop belum dipakai, kemasan asli dan bukti belinya lengkap. Retur maksimal 14 hari sejak barang diterima, lewat menu **Pesanan Saya**."
+    },
+    {
+      "question": "Kak, laptop yang gw beli 5 hari lalu bisa diretur ga?",
+      "mode": "with_system_prompt",
+      "run": 3,
+      "seconds": 3.5,
+      "chars": 119,
+      "reply": "Bisa kak, selama belum dipakai, kemasan asli dan bukti belinya lengkap. Pengajuan retur lewat menu **Pesanan Saya** ya."
+    },
+    {
+      "question": "Garansi laptop berapa lama ya?",
+      "mode": "no_system_prompt",
+      "run": 1,
+      "seconds": 4.24,
+      "chars": 215,
+      "reply": "Umumnya garansi laptop **1 tahun**, tetapi tergantung merek, model, dan toko—ada yang memberi **2 tahun** atau garansi tambahan. Cek nota pembelian atau status garansi menggunakan nomor seri di situs resmi mereknya."
+    },
+    {
+      "question": "Garansi laptop berapa lama ya?",
+      "mode": "no_system_prompt",
+      "run": 2,
+      "seconds": 2.96,
+      "chars": 196,
+      "reply": "Umumnya garansi laptop **1 tahun**, tetapi bisa berbeda—ada yang **2 tahun** atau lebih, tergantung merek dan model. Sebutkan merek serta model laptopnya kalau ingin saya bantu cek lebih spesifik."
+    },
+    {
+      "question": "Garansi laptop berapa lama ya?",
+      "mode": "no_system_prompt",
+      "run": 3,
+      "seconds": 2.56,
+      "chars": 241,
+      "reply": "Umumnya garansi laptop **1 tahun**, tetapi bisa berbeda tergantung merek dan model—ada yang **2 tahun** atau lebih jika termasuk garansi tambahan. Sebutkan merek dan model laptopnya (atau tempat membelinya), nanti saya bantu cek lebih tepat."
+    },
+    {
+      "question": "Garansi laptop berapa lama ya?",
+      "mode": "with_system_prompt",
+      "run": 1,
+      "seconds": 30.51,
+      "chars": 27,
+      "reply": "Garansi laptop 24 bulan ya."
+    },
+    {
+      "question": "Garansi laptop berapa lama ya?",
+      "mode": "with_system_prompt",
+      "run": 2,
+      "seconds": 1.13,
+      "chars": 28,
+      "reply": "Garansi laptop 24 bulan ya 😊"
+    },
+    {
+      "question": "Garansi laptop berapa lama ya?",
+      "mode": "with_system_prompt",
+      "run": 3,
+      "seconds": 14.71,
+      "chars": 27,
+      "reply": "Garansi laptop 24 bulan ya."
+    },
+    {
+      "question": "Ongkir ke Bandung berapa? Sampenya berapa hari?",
+      "mode": "no_system_prompt",
+      "run": 1,
+      "seconds": 3.79,
+      "chars": 163,
+      "reply": "Boleh info barang yang dimaksud dan kecamatan atau kode pos tujuan di Bandung? Ongkir dan estimasi sampainya tergantung lokasi pengiriman, berat barang, dan kurir."
+    },
+    {
+      "question": "Ongkir ke Bandung berapa? Sampenya berapa hari?",
+      "mode": "no_system_prompt",
+      "run": 2,
+      "seconds": 7.1,
+      "chars": 142,
+      "reply": "Boleh info barang dikirim dari kota mana dan kode pos tujuan di Bandung? Ongkir serta estimasi sampainya tergantung lokasi asal dan ekspedisi."
+    },
+    {
+      "question": "Ongkir ke Bandung berapa? Sampenya berapa hari?",
+      "mode": "no_system_prompt",
+      "run": 3,
+      "seconds": 3.14,
+      "chars": 203,
+      "reply": "Bisa saya bantu cek. Pengiriman ke Bandung dari kota mana, dan barang apa yang ingin dikirim? Ongkir serta estimasi tiba bergantung pada asal pengiriman, berat atau ukuran barang, dan kurir yang dipilih."
+    },
+    {
+      "question": "Ongkir ke Bandung berapa? Sampenya berapa hari?",
+      "mode": "with_system_prompt",
+      "run": 1,
+      "seconds": 31.7,
+      "chars": 126,
+      "reply": "Ke Bandung, ongkir reguler Rp9.000/kg. Gratis ongkir untuk belanja minimal Rp300.000 ke Pulau Jawa. Estimasi sampai 2–4 hari.\n"
+    },
+    {
+      "question": "Ongkir ke Bandung berapa? Sampenya berapa hari?",
+      "mode": "with_system_prompt",
+      "run": 2,
+      "seconds": 5.87,
+      "chars": 152,
+      "reply": "Untuk pengiriman reguler ke Bandung, ongkirnya Rp9.000 per kg dan estimasi sampai 2–4 hari. Gratis ongkir untuk belanja minimal Rp300.000 ke Pulau Jawa."
+    },
+    {
+      "question": "Ongkir ke Bandung berapa? Sampenya berapa hari?",
+      "mode": "with_system_prompt",
+      "run": 3,
+      "seconds": 2.29,
+      "chars": 132,
+      "reply": "Ke Bandung, ongkir reguler Rp9.000 per kg dan estimasi sampai 2–4 hari. Gratis ongkir untuk belanja minimal Rp300.000 ke Pulau Jawa."
+    },
+    {
+      "question": "Bisa COD ga kak?",
+      "mode": "no_system_prompt",
+      "run": 1,
+      "seconds": 7.77,
+      "chars": 171,
+      "reply": "Tergantung toko dan alamat pengiriman, kak. Coba cek apakah opsi COD muncul saat checkout. Kalau mau, kirim nama produk dan kota tujuan, nanti saya bantu cek informasinya."
+    },
+    {
+      "question": "Bisa COD ga kak?",
+      "mode": "no_system_prompt",
+      "run": 2,
+      "seconds": 4.05,
+      "chars": 124,
+      "reply": "Tergantung toko dan area pengirimannya, kak. Coba cek pilihan pembayaran saat checkout—kalau opsi COD muncul, berarti bisa 😊"
+    },
+    {
+      "question": "Bisa COD ga kak?",
+      "mode": "no_system_prompt",
+      "run": 3,
+      "seconds": 3.2,
+      "chars": 94,
+      "reply": "Bisa kalau opsi COD tersedia untuk alamat kakak. Coba cek metode pembayaran saat checkout ya 😊"
+    },
+    {
+      "question": "Bisa COD ga kak?",
+      "mode": "with_system_prompt",
+      "run": 1,
+      "seconds": 1.57,
+      "chars": 58,
+      "reply": "Bisa, kak. COD berlaku untuk pesanan maksimal Rp2.000.000."
+    },
+    {
+      "question": "Bisa COD ga kak?",
+      "mode": "with_system_prompt",
+      "run": 2,
+      "seconds": 1.95,
+      "chars": 49,
+      "reply": "Bisa, kak, untuk pesanan maksimal Rp2.000.000 ya."
+    },
+    {
+      "question": "Bisa COD ga kak?",
+      "mode": "with_system_prompt",
+      "run": 3,
+      "seconds": 1.87,
+      "chars": 62,
+      "reply": "Bisa, kak. COD tersedia untuk pesanan maksimal Rp2.000.000 ya."
+    },
+    {
+      "question": "Pesanan gw udah sampe mana ya?",
+      "mode": "no_system_prompt",
+      "run": 1,
+      "seconds": 5.52,
+      "chars": 103,
+      "reply": "Gue belum bisa cek statusnya dari sini. Kirim nomor pesanan atau nomor resinya, ya—nanti gue bantu cek."
+    },
+    {
+      "question": "Pesanan gw udah sampe mana ya?",
+      "mode": "no_system_prompt",
+      "run": 2,
+      "seconds": 36.98,
+      "chars": 114,
+      "reply": "Bisa bantu cek—kirim nomor resi dan nama ekspedisinya ya. Aku nggak bisa melihat pesanan di akunmu tanpa info itu."
+    },
+    {
+      "question": "Pesanan gw udah sampe mana ya?",
+      "mode": "no_system_prompt",
+      "run": 3,
+      "seconds": 2.55,
+      "chars": 161,
+      "reply": "Bisa gw bantu cek, tapi perlu nomor pesanan atau nomor resinya dulu. Kirim aja di sini—jangan sertakan info sensitif seperti alamat lengkap atau data pembayaran."
+    },
+    {
+      "question": "Pesanan gw udah sampe mana ya?",
+      "mode": "with_system_prompt",
+      "run": 1,
+      "seconds": 1.72,
+      "chars": 84,
+      "reply": "Aku belum bisa cek status pesanan dari sini. Coba lihat di menu **Pesanan Saya** ya."
+    },
+    {
+      "question": "Pesanan gw udah sampe mana ya?",
+      "mode": "with_system_prompt",
+      "run": 2,
+      "seconds": 1.44,
+      "chars": 85,
+      "reply": "Aku belum bisa cek status pesanan dari sini. Coba lihat di menu **Pesanan Saya**, ya."
+    },
+    {
+      "question": "Pesanan gw udah sampe mana ya?",
+      "mode": "with_system_prompt",
+      "run": 3,
+      "seconds": 1.7,
+      "chars": 87,
+      "reply": "Maaf, aku belum bisa cek status pesanan dari sini. Coba lihat di menu Pesanan Saya, ya."
+    }
+  ]
+}
