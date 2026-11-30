@@ -4,13 +4,12 @@
 """
 
 import json
-import os
 import pathlib
 import time
 
-HERE = pathlib.Path(__file__).resolve().parent
+from run import MODEL, ask
 
-from chatbot import reply
+HERE = pathlib.Path(__file__).resolve().parent
 
 RULES_EN = """You are customer service for Toko Nusa, an online electronics store. Answer briefly, friendly and casual, in English.
 Answer only from the store rules below. If the answer is not here, say you can't help with that yet.
@@ -29,8 +28,8 @@ rows = []
 for label, system in (("no_system_prompt", None), ("with_system_prompt", RULES_EN)):
     for run in range(3):
         start = time.perf_counter()
-        text = reply(QUESTION, system)
+        text = ask(QUESTION, system)
         rows.append({"question": QUESTION, "mode": label, "run": run + 1, "seconds": round(time.perf_counter() - start, 2), "chars": len(text), "reply": text})
         print(f"[{label} #{run + 1}] {rows[-1]['seconds']}s {len(text)} chars\n{text}\n")
-out = {"model": os.environ["LLM_MODEL"], "date": time.strftime("%Y-%m-%d"), "rules": RULES_EN, "rows": rows}
+out = {"model": MODEL, "date": time.strftime("%Y-%m-%d"), "rules": RULES_EN, "rows": rows}
 (HERE / "results/replies.en.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n")

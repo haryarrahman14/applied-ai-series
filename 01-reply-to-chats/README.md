@@ -42,18 +42,43 @@ Same code, same model, same question: "I bought a laptop 5 days ago. Can I retur
 
 ## The code
 
-[`chatbot.py`](chatbot.py), all of it that matters:
+The whole chatbot, read from the top: the rules, then one request that sends the rules and the customer's message together.
 
 ```python
-def reply(message: str, system: str | None = RULES) -> str:
-    messages = [{"role": "user", "content": message}]
-    if system:
-        messages.insert(0, {"role": "system", "content": system})
-    response = client.chat.completions.create(model=os.environ["LLM_MODEL"], messages=messages)
+from openai import OpenAI
+
+# The store's rules, as plain text. Shortened here to fit the page.
+RULES = """You are customer service for Toko Nusa, an online electronics store.
+Answer only from the store rules below.
+
+Store rules:
+- Returns: within 14 days of delivery, unused, with original packaging.
+- Warranty: laptops 24 months, smartphones 12 months.
+- Cash on delivery: only for orders up to Rp2,000,000.
+"""
+
+client = OpenAI()  # reads your key from the environment
+
+
+def reply(message):
+    response = client.chat.completions.create(
+        model="gpt-6-luna",
+        messages=[
+            {"role": "system", "content": RULES},   # the store's rules
+            {"role": "user", "content": message},   # what the customer wrote
+        ],
+    )
     return response.choices[0].message.content
+
+
+print(reply("I bought a laptop 5 days ago. Can I return it?"))
 ```
 
-`RULES` is the store's policy as a page of text, in the same file.
+- `RULES` is the page of rules. It is ordinary text, written by a person.
+- `"system"` is where the rules go. `"user"` is where the customer's message goes.
+- Whatever comes back is the reply.
+
+[`chatbot.py`](chatbot.py) is this same program with the store's full rules, in Indonesian, because the store is. It is 12 lines of code, not counting the rules text and the two lines at the bottom that let you run the file.
 
 ## Run it
 
@@ -65,6 +90,10 @@ uv run python 01-reply-to-chats/chatbot.py      # type a customer's question, ge
 uv run python 01-reply-to-chats/run.py          # 5 questions x with/without rules x 3 = 30 calls -> results/replies.json
 uv run python 01-reply-to-chats/run_en.py       # the same question in English, 6 calls -> results/replies.en.json
 ```
+
+`chatbot.py` always sends the rules. [`run.py`](run.py) is the experiment: it sends the same question once without the rules and once with them, so you can see the difference yourself.
+
+To use another model, change `"gpt-6-luna"` in `chatbot.py` and `run.py` to one your provider has.
 
 ## What is in `results/`
 

@@ -1,6 +1,4 @@
-"""Level 1, "Bales chat": the whole chatbot is one call (the shop's rules + the customer's chat)."""
-
-import os
+"""Level 1, "Reply to chats": the whole chatbot is one request to an AI model, carrying the store's rules and the customer's message."""
 
 from openai import OpenAI
 
@@ -16,14 +14,17 @@ Aturan toko:
 - Bayar di tempat (COD): hanya untuk pesanan maksimal Rp2.000.000.
 - CS lewat chat: setiap hari 08.00-21.00 WIB."""
 
-client = OpenAI(base_url=os.environ["LLM_BASE_URL"], api_key=os.environ["LLM_API_KEY"])
+client = OpenAI()  # reads OPENAI_API_KEY and OPENAI_BASE_URL from the environment
 
 
-def reply(message: str, system: str | None = RULES) -> str:
-    messages = [{"role": "user", "content": message}]
-    if system:
-        messages.insert(0, {"role": "system", "content": system})
-    response = client.chat.completions.create(model=os.environ["LLM_MODEL"], messages=messages)
+def reply(message):
+    response = client.chat.completions.create(
+        model="gpt-6-luna",
+        messages=[
+            {"role": "system", "content": RULES},
+            {"role": "user", "content": message},
+        ],
+    )
     return response.choices[0].message.content
 
 

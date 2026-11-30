@@ -36,12 +36,12 @@ You need:
 Then:
 
 ```sh
-cp .env.example .env          # fill in the three values
+cp .env.example .env          # fill in your key and your provider's address
 set -a; source .env; set +a
 uv run python 01-reply-to-chats/chatbot.py
 ```
 
-Type a customer's question and you get one reply. Each part's README lists its other scripts and how many calls they make.
+Type a customer's question and you get one reply. The model's name is in `chatbot.py`; change it to one your provider has. Each part's README lists its other scripts and how many calls they make.
 
 ## What is real here
 
