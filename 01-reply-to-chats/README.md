@@ -42,12 +42,11 @@ Same code, same model, same question: "I bought a laptop 5 days ago. Can I retur
 
 ## The code
 
-The whole chatbot, read from the top: the rules, then one request that sends the rules and the customer's message together.
+The whole chatbot, read from the top: the rules, then one request that sends the rules and the customer's message together. The rules are shortened here to fit the page.
 
 ```python
 from openai import OpenAI
 
-# The store's rules, as plain text. Shortened here to fit the page.
 RULES = """You are customer service for Toko Nusa, an online electronics store.
 Answer only from the store rules below.
 
