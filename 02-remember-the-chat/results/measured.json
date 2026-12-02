@@ -1,0 +1,52 @@
+{
+  "id": {
+    "model": "gpt-6-luna",
+    "date": "2026-11-30",
+    "runs": 3,
+    "input_tokens_alone": {
+      "chat1": 258,
+      "chat2": 258,
+      "chat3": 250,
+      "chat4": 252,
+      "chat5": 252
+    },
+    "input_tokens_with_history": {
+      "chat1": 258,
+      "chat2": 298,
+      "chat3": 332,
+      "chat4": 363,
+      "chat5": 423
+    },
+    "chat5_over_chat1": 1.64,
+    "chat2_alone_replies": [
+      "Maaf, aku nggak bisa melihat riwayat chat atau pesananmu, jadi belum tahu namamu dan tadi beli apa, ya.",
+      "Maaf ya, aku nggak bisa melihat riwayat chat atau pesananmu, jadi belum tahu nama dan barang yang kamu beli.",
+      "Maaf, aku nggak bisa melihat riwayat chat atau pesananmu, jadi belum tahu nama dan barang yang kamu beli."
+    ]
+  },
+  "en": {
+    "model": "gpt-6-luna",
+    "date": "2026-11-30",
+    "runs": 3,
+    "input_tokens_alone": {
+      "chat1": 238,
+      "chat2": 239,
+      "chat3": 230,
+      "chat4": 238,
+      "chat5": 231
+    },
+    "input_tokens_with_history": {
+      "chat1": 238,
+      "chat2": 277,
+      "chat3": 304,
+      "chat4": 338,
+      "chat5": 391
+    },
+    "chat5_over_chat1": 1.64,
+    "chat2_alone_replies": [
+      "Sorry, I can’t see your past chats or order details, so I don’t know your name or what you bought. You can check your order in the My Orders menu.",
+      "I can’t see your account or past orders, so I don’t know your name or what you bought. You can check your purchase in My Orders.",
+      "I don’t have access to your name or purchase history, so I can’t tell what you bought. Check your My Orders menu for order details."
+    ]
+  }
+}

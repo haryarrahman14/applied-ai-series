@@ -13,6 +13,7 @@ Each part is one short video, one question, and code small enough to read in a m
 | # | Question | Short answer | Code | Article |
 |---|---|---|---|---|
 | 01 | What's actually inside a customer-service chatbot? | An AI model that is handed the store's rules with every message. 12 lines of code. | [01-reply-to-chats](01-reply-to-chats/) | [read](https://haryarrahman.tech/blog/whats-inside-a-customer-service-chatbot) |
+| 02 | How does a chatbot remember your last message? | It doesn't. The app keeps the conversation and sends all of it again every time. | [02-remember-the-chat](02-remember-the-chat/) | [read](https://haryarrahman.tech/blog/how-does-a-chatbot-remember-your-last-message) |
 
 ## The seven levels
 

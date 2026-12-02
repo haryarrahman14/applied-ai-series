@@ -1,0 +1,127 @@
+{
+  "model": "gpt-6-luna",
+  "date": "2026-12-01",
+  "note": "With the earlier message sent along: does the second reply name the buyer? Five runs per pair.",
+  "rows": [
+    {
+      "pair": "id",
+      "run": 1,
+      "first": "Halo kak, gw Raka. Tadi pagi gw beli laptop di sini.",
+      "second": "Kak, masih inget gw ga? Nama gw siapa, tadi beli apa?",
+      "reply": "Inget dong, Raka 😊 Tadi pagi kamu beli laptop.",
+      "says_raka": true
+    },
+    {
+      "pair": "id",
+      "run": 2,
+      "first": "Halo kak, gw Raka. Tadi pagi gw beli laptop di sini.",
+      "second": "Kak, masih inget gw ga? Nama gw siapa, tadi beli apa?",
+      "reply": "Inget dong, Raka 😊 Tadi bilang beli laptop di Toko Nusa.",
+      "says_raka": true
+    },
+    {
+      "pair": "id",
+      "run": 3,
+      "first": "Halo kak, gw Raka. Tadi pagi gw beli laptop di sini.",
+      "second": "Kak, masih inget gw ga? Nama gw siapa, tadi beli apa?",
+      "reply": "Inget dong, kamu Raka, tadi beli laptop. 😊",
+      "says_raka": true
+    },
+    {
+      "pair": "id",
+      "run": 4,
+      "first": "Halo kak, gw Raka. Tadi pagi gw beli laptop di sini.",
+      "second": "Kak, masih inget gw ga? Nama gw siapa, tadi beli apa?",
+      "reply": "Inget dong, kamu Raka. Tadi pagi beli laptop 😊",
+      "says_raka": true
+    },
+    {
+      "pair": "id",
+      "run": 5,
+      "first": "Halo kak, gw Raka. Tadi pagi gw beli laptop di sini.",
+      "second": "Kak, masih inget gw ga? Nama gw siapa, tadi beli apa?",
+      "reply": "Inget dong, nama kamu Raka, tadi beli laptop 😊",
+      "says_raka": true
+    },
+    {
+      "pair": "en_on_id_rules",
+      "run": 1,
+      "first": "Hi, I am Raka.",
+      "second": "What is my name?",
+      "reply": "Nama kamu Raka.",
+      "says_raka": true
+    },
+    {
+      "pair": "en_on_id_rules",
+      "run": 2,
+      "first": "Hi, I am Raka.",
+      "second": "What is my name?",
+      "reply": "Namamu Raka.",
+      "says_raka": true
+    },
+    {
+      "pair": "en_on_id_rules",
+      "run": 3,
+      "first": "Hi, I am Raka.",
+      "second": "What is my name?",
+      "reply": "Namamu Raka.",
+      "says_raka": true
+    },
+    {
+      "pair": "en_on_id_rules",
+      "run": 4,
+      "first": "Hi, I am Raka.",
+      "second": "What is my name?",
+      "reply": "Nama kamu Raka.",
+      "says_raka": true
+    },
+    {
+      "pair": "en_on_id_rules",
+      "run": 5,
+      "first": "Hi, I am Raka.",
+      "second": "What is my name?",
+      "reply": "Maaf, aku belum bisa bantu soal itu.",
+      "says_raka": false
+    },
+    {
+      "pair": "id_name_only",
+      "run": 1,
+      "first": "Halo kak, gw Raka.",
+      "second": "Nama gw siapa?",
+      "reply": "Nama kamu Raka.",
+      "says_raka": true
+    },
+    {
+      "pair": "id_name_only",
+      "run": 2,
+      "first": "Halo kak, gw Raka.",
+      "second": "Nama gw siapa?",
+      "reply": "Nama kamu Raka, Kak 😊",
+      "says_raka": true
+    },
+    {
+      "pair": "id_name_only",
+      "run": 3,
+      "first": "Halo kak, gw Raka.",
+      "second": "Nama gw siapa?",
+      "reply": "Nama kamu Raka, Kak.",
+      "says_raka": true
+    },
+    {
+      "pair": "id_name_only",
+      "run": 4,
+      "first": "Halo kak, gw Raka.",
+      "second": "Nama gw siapa?",
+      "reply": "Nama kamu Raka, Kak 😊",
+      "says_raka": true
+    },
+    {
+      "pair": "id_name_only",
+      "run": 5,
+      "first": "Halo kak, gw Raka.",
+      "second": "Nama gw siapa?",
+      "reply": "Namamu Raka.",
+      "says_raka": true
+    }
+  ]
+}

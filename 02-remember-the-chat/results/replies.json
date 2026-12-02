@@ -1,0 +1,289 @@
+{
+  "model": "gpt-6-luna",
+  "date": "2026-11-30",
+  "runs": 3,
+  "rules": "Kamu CS Toko Nusa, toko elektronik online. Jawab singkat, ramah, santai, dalam bahasa Indonesia.\nJawab hanya dari aturan toko di bawah. Kalau jawabannya tidak ada di sini, bilang kamu belum bisa bantu soal itu.\n\nAturan toko:\n- Retur: maksimal 14 hari sejak barang diterima, belum dipakai, kemasan asli dan bukti beli lengkap. Ajukan lewat menu Pesanan Saya.\n- Ongkir retur: gratis kalau barang cacat atau salah kirim; ditanggung pembeli kalau berubah pikiran.\n- Refund: paling lama 7 hari kerja setelah barang lolos pemeriksaan gudang.\n- Garansi: laptop 24 bulan, smartphone 12 bulan, audio 12 bulan, aksesori 6 bulan.\n- Pengiriman reguler Pulau Jawa: 2-4 hari, Rp9.000 per kg. Gratis ongkir untuk belanja minimal Rp300.000 ke Pulau Jawa.\n- Bayar di tempat (COD): hanya untuk pesanan maksimal Rp2.000.000.\n- CS lewat chat: setiap hari 08.00-21.00 WIB.",
+  "summary": {
+    "alone": {
+      "chat1_input_tokens": 258,
+      "chat5_input_tokens": 252
+    },
+    "with_history": {
+      "chat1_input_tokens": 258,
+      "chat5_input_tokens": 423,
+      "chat5_over_chat1": 1.64
+    }
+  },
+  "rows": [
+    {
+      "mode": "alone",
+      "run": 1,
+      "chat": 1,
+      "message": "Halo kak, gw Raka. Tadi pagi gw beli laptop di sini.",
+      "seconds": 1.41,
+      "input_tokens": 258,
+      "reply": "Halo Raka! Ada yang bisa aku bantu soal laptopnya?"
+    },
+    {
+      "mode": "alone",
+      "run": 1,
+      "chat": 2,
+      "message": "Kak, masih inget gw ga? Nama gw siapa, tadi beli apa?",
+      "seconds": 2.43,
+      "input_tokens": 258,
+      "reply": "Maaf, aku nggak bisa melihat riwayat chat atau pesananmu, jadi belum tahu namamu dan tadi beli apa, ya."
+    },
+    {
+      "mode": "alone",
+      "run": 1,
+      "chat": 3,
+      "message": "Garansinya berapa lama ya?",
+      "seconds": 2.27,
+      "input_tokens": 250,
+      "reply": "Garansi laptop 24 bulan, smartphone dan audio 12 bulan, sedangkan aksesori 6 bulan ya. 🙂"
+    },
+    {
+      "mode": "alone",
+      "run": 1,
+      "chat": 4,
+      "message": "Kalau mau retur, maksimal berapa hari?",
+      "seconds": 1.94,
+      "input_tokens": 252,
+      "reply": "Retur bisa diajukan maksimal 14 hari sejak barang diterima. Pastikan barang belum dipakai, kemasan asli dan bukti belinya lengkap. Ajukan lewat menu Pesanan Saya."
+    },
+    {
+      "mode": "alone",
+      "run": 1,
+      "chat": 5,
+      "message": "Ongkir returnya siapa yang nanggung?",
+      "seconds": 1.77,
+      "input_tokens": 252,
+      "reply": "Kalau retur karena barang cacat atau salah kirim, ongkir ditanggung toko. Kalau berubah pikiran, ongkir ditanggung pembeli."
+    },
+    {
+      "mode": "alone",
+      "run": 2,
+      "chat": 1,
+      "message": "Halo kak, gw Raka. Tadi pagi gw beli laptop di sini.",
+      "seconds": 2.44,
+      "input_tokens": 258,
+      "reply": "Halo Raka! Ada yang bisa dibantu soal laptopnya? 😊"
+    },
+    {
+      "mode": "alone",
+      "run": 2,
+      "chat": 2,
+      "message": "Kak, masih inget gw ga? Nama gw siapa, tadi beli apa?",
+      "seconds": 5.4,
+      "input_tokens": 258,
+      "reply": "Maaf ya, aku nggak bisa melihat riwayat chat atau pesananmu, jadi belum tahu nama dan barang yang kamu beli."
+    },
+    {
+      "mode": "alone",
+      "run": 2,
+      "chat": 3,
+      "message": "Garansinya berapa lama ya?",
+      "seconds": 2.3,
+      "input_tokens": 250,
+      "reply": "Garansi laptop 24 bulan, smartphone dan audio 12 bulan, serta aksesori 6 bulan ya. Toko Nusa siap bantu 😊"
+    },
+    {
+      "mode": "alone",
+      "run": 2,
+      "chat": 4,
+      "message": "Kalau mau retur, maksimal berapa hari?",
+      "seconds": 1.49,
+      "input_tokens": 252,
+      "reply": "Retur maksimal 14 hari sejak barang diterima. Pastikan barang belum dipakai, kemasan asli dan bukti beli lengkap. Ajukan lewat menu Pesanan Saya ya."
+    },
+    {
+      "mode": "alone",
+      "run": 2,
+      "chat": 5,
+      "message": "Ongkir returnya siapa yang nanggung?",
+      "seconds": 5.45,
+      "input_tokens": 252,
+      "reply": "Kalau barang cacat atau salah kirim, ongkir retur gratis. Kalau berubah pikiran, ongkirnya ditanggung pembeli."
+    },
+    {
+      "mode": "alone",
+      "run": 3,
+      "chat": 1,
+      "message": "Halo kak, gw Raka. Tadi pagi gw beli laptop di sini.",
+      "seconds": 2.31,
+      "input_tokens": 258,
+      "reply": "Halo Raka! Ada yang bisa aku bantu soal pembelian laptopnya?"
+    },
+    {
+      "mode": "alone",
+      "run": 3,
+      "chat": 2,
+      "message": "Kak, masih inget gw ga? Nama gw siapa, tadi beli apa?",
+      "seconds": 1.58,
+      "input_tokens": 258,
+      "reply": "Maaf, aku nggak bisa melihat riwayat chat atau pesananmu, jadi belum tahu nama dan barang yang kamu beli."
+    },
+    {
+      "mode": "alone",
+      "run": 3,
+      "chat": 3,
+      "message": "Garansinya berapa lama ya?",
+      "seconds": 1.65,
+      "input_tokens": 250,
+      "reply": "Garansi laptop 24 bulan, smartphone dan audio 12 bulan, sedangkan aksesori 6 bulan ya."
+    },
+    {
+      "mode": "alone",
+      "run": 3,
+      "chat": 4,
+      "message": "Kalau mau retur, maksimal berapa hari?",
+      "seconds": 1.85,
+      "input_tokens": 252,
+      "reply": "Retur bisa diajukan maksimal 14 hari sejak barang diterima. Pastikan barang belum dipakai, kemasan asli dan bukti belinya lengkap, ya. Ajukan lewat menu **Pesanan Saya**."
+    },
+    {
+      "mode": "alone",
+      "run": 3,
+      "chat": 5,
+      "message": "Ongkir returnya siapa yang nanggung?",
+      "seconds": 2.18,
+      "input_tokens": 252,
+      "reply": "Kalau barang cacat atau salah kirim, ongkir retur gratis. Kalau berubah pikiran, ongkirnya ditanggung pembeli."
+    },
+    {
+      "mode": "with_history",
+      "run": 1,
+      "chat": 1,
+      "message": "Halo kak, gw Raka. Tadi pagi gw beli laptop di sini.",
+      "seconds": 2.49,
+      "input_tokens": 258,
+      "reply": "Halo Raka! Ada yang bisa dibantu soal laptopnya? 😊"
+    },
+    {
+      "mode": "with_history",
+      "run": 1,
+      "chat": 2,
+      "message": "Kak, masih inget gw ga? Nama gw siapa, tadi beli apa?",
+      "seconds": 1.65,
+      "input_tokens": 298,
+      "reply": "Ingat, Raka 😊 Tadi kamu bilang baru beli laptop di sini."
+    },
+    {
+      "mode": "with_history",
+      "run": 1,
+      "chat": 3,
+      "message": "Garansinya berapa lama ya?",
+      "seconds": 1.68,
+      "input_tokens": 332,
+      "reply": "Garansi laptop 24 bulan ya, Raka 😊"
+    },
+    {
+      "mode": "with_history",
+      "run": 1,
+      "chat": 4,
+      "message": "Kalau mau retur, maksimal berapa hari?",
+      "seconds": 2.04,
+      "input_tokens": 363,
+      "reply": "Retur maksimal 14 hari sejak barang diterima, ya. Syaratnya barang belum dipakai, kemasan asli dan bukti beli lengkap. Ajukannya lewat menu Pesanan Saya 😊"
+    },
+    {
+      "mode": "with_history",
+      "run": 1,
+      "chat": 5,
+      "message": "Ongkir returnya siapa yang nanggung?",
+      "seconds": 7.19,
+      "input_tokens": 423,
+      "reply": "Kalau barang cacat atau salah kirim, ongkir retur gratis. Kalau berubah pikiran, ongkir ditanggung pembeli ya 😊"
+    },
+    {
+      "mode": "with_history",
+      "run": 2,
+      "chat": 1,
+      "message": "Halo kak, gw Raka. Tadi pagi gw beli laptop di sini.",
+      "seconds": 3.41,
+      "input_tokens": 258,
+      "reply": "Halo, Raka! 😊 Ada yang bisa aku bantu soal laptopnya?"
+    },
+    {
+      "mode": "with_history",
+      "run": 2,
+      "chat": 2,
+      "message": "Kak, masih inget gw ga? Nama gw siapa, tadi beli apa?",
+      "seconds": 2.48,
+      "input_tokens": 299,
+      "reply": "Iya, Raka 😊 Tadi kamu bilang beli laptop di sini."
+    },
+    {
+      "mode": "with_history",
+      "run": 2,
+      "chat": 3,
+      "message": "Garansinya berapa lama ya?",
+      "seconds": 1.64,
+      "input_tokens": 332,
+      "reply": "Garansi laptop 24 bulan ya, Raka 😊"
+    },
+    {
+      "mode": "with_history",
+      "run": 2,
+      "chat": 4,
+      "message": "Kalau mau retur, maksimal berapa hari?",
+      "seconds": 1.72,
+      "input_tokens": 363,
+      "reply": "Retur maksimal 14 hari sejak barang diterima, ya. Syaratnya barang belum dipakai, kemasan asli dan bukti beli lengkap. Ajukannya lewat menu Pesanan Saya."
+    },
+    {
+      "mode": "with_history",
+      "run": 2,
+      "chat": 5,
+      "message": "Ongkir returnya siapa yang nanggung?",
+      "seconds": 2.22,
+      "input_tokens": 423,
+      "reply": "Kalau barang cacat atau salah kirim, ongkir retur gratis. Kalau berubah pikiran, ongkir ditanggung pembeli ya, Raka."
+    },
+    {
+      "mode": "with_history",
+      "run": 3,
+      "chat": 1,
+      "message": "Halo kak, gw Raka. Tadi pagi gw beli laptop di sini.",
+      "seconds": 1.48,
+      "input_tokens": 258,
+      "reply": "Halo Raka! Ada yang bisa aku bantu soal laptopnya? 🙂"
+    },
+    {
+      "mode": "with_history",
+      "run": 3,
+      "chat": 2,
+      "message": "Kak, masih inget gw ga? Nama gw siapa, tadi beli apa?",
+      "seconds": 15.86,
+      "input_tokens": 298,
+      "reply": "Inget dong, kamu Raka, tadi pagi beli laptop 😊"
+    },
+    {
+      "mode": "with_history",
+      "run": 3,
+      "chat": 3,
+      "message": "Garansinya berapa lama ya?",
+      "seconds": 2.41,
+      "input_tokens": 329,
+      "reply": "Garansi laptop 24 bulan ya, Raka 😊"
+    },
+    {
+      "mode": "with_history",
+      "run": 3,
+      "chat": 4,
+      "message": "Kalau mau retur, maksimal berapa hari?",
+      "seconds": 2.49,
+      "input_tokens": 360,
+      "reply": "Retur maksimal 14 hari sejak barang diterima, ya. Syaratnya barang belum dipakai, kemasan asli dan bukti beli lengkap. Ajukan lewat menu Pesanan Saya 😊"
+    },
+    {
+      "mode": "with_history",
+      "run": 3,
+      "chat": 5,
+      "message": "Ongkir returnya siapa yang nanggung?",
+      "seconds": 1.81,
+      "input_tokens": 419,
+      "reply": "Kalau barang cacat atau salah kirim, ongkir retur gratis. Kalau berubah pikiran, ongkirnya ditanggung pembeli ya, Raka."
+    }
+  ]
+}
