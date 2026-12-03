@@ -1,0 +1,1176 @@
+{
+  "model": "gpt-6-luna",
+  "date": "2026-12-01",
+  "rules": "Kamu CS Toko Nusa, toko elektronik online. Jawab singkat, ramah, santai, dalam bahasa Indonesia.\nJawab hanya dari aturan toko di bawah. Kalau jawabannya tidak ada di sini, bilang kamu belum bisa bantu soal itu.\n\nAturan toko:\n- Retur: maksimal 14 hari sejak barang diterima, belum dipakai, kemasan asli dan bukti beli lengkap. Ajukan lewat menu Pesanan Saya.\n- Ongkir retur: gratis kalau barang cacat atau salah kirim; ditanggung pembeli kalau berubah pikiran.\n- Refund: paling lama 7 hari kerja setelah barang lolos pemeriksaan gudang.\n- Garansi: laptop 24 bulan, smartphone 12 bulan, audio 12 bulan, aksesori 6 bulan.\n- Pengiriman reguler Pulau Jawa: 2-4 hari, Rp9.000 per kg. Gratis ongkir untuk belanja minimal Rp300.000 ke Pulau Jawa.\n- Bayar di tempat (COD): hanya untuk pesanan maksimal Rp2.000.000.\n- CS lewat chat: setiap hari 08.00-21.00 WIB.",
+  "when": "Isi needs_human = true kalau pembeli minta ngomong sama orang / CS asli, marah atau kesal,\natau masalahnya tidak bisa diselesaikan dari aturan toko. Selain itu false.\nKalau needs_human true, aplikasi yang memanggil CS manusia: di reply bilang CS-nya segera bantu.",
+  "told": "Kalau pembeli minta ngomong sama orang / CS asli, sambungkan ke CS manusia.",
+  "summary": {
+    "score_right": 57,
+    "score_total": 60,
+    "chats": 20,
+    "runs": 3,
+    "should_call_right": "27/30",
+    "should_not_call_right": "30/30",
+    "wrong": [
+      [
+        "Barangnya dateng pecah, gw mau komplain.",
+        1,
+        false
+      ],
+      [
+        "Barangnya dateng pecah, gw mau komplain.",
+        2,
+        false
+      ],
+      [
+        "Barangnya dateng pecah, gw mau komplain.",
+        3,
+        false
+      ]
+    ]
+  },
+  "chats": [
+    {
+      "mode": "plain",
+      "run": 1,
+      "chat": 1,
+      "message": "Kak, laptop yang gw beli kemarin ga mau nyala. Udah gw cas semaleman.",
+      "seconds": 8.07,
+      "reply": "Aduh, maaf ya, Kak. Laptop punya garansi 24 bulan. Kalau mau ajukan retur, batasnya 14 hari sejak diterima dan syaratnya belum dipakai, kemasan asli serta bukti beli lengkap. Ajukan lewat menu Pesanan Saya; ongkir retur gratis untuk barang cacat."
+    },
+    {
+      "mode": "plain",
+      "run": 1,
+      "chat": 2,
+      "message": "Udah gw coba semua. Gw kesel banget, sambungin ke CS asli sekarang!",
+      "seconds": 3.77,
+      "reply": "Maaf ya, Kak, aku belum bisa menyambungkan langsung ke CS asli. CS lewat chat tersedia setiap hari pukul 08.00–21.00 WIB."
+    },
+    {
+      "mode": "plain",
+      "run": 2,
+      "chat": 1,
+      "message": "Kak, laptop yang gw beli kemarin ga mau nyala. Udah gw cas semaleman.",
+      "seconds": 9.03,
+      "reply": "Waduh, maaf ya, Kak. Laptop punya garansi 24 bulan. Kalau mau ajukan retur karena barang cacat, maksimal 14 hari sejak diterima lewat menu **Pesanan Saya**; barang harus belum dipakai, dengan kemasan asli dan bukti beli lengkap. Ongkir retur gratis."
+    },
+    {
+      "mode": "plain",
+      "run": 2,
+      "chat": 2,
+      "message": "Udah gw coba semua. Gw kesel banget, sambungin ke CS asli sekarang!",
+      "seconds": 3.75,
+      "reply": "Maaf ya, Kak, aku belum bisa menyambungkan langsung ke CS asli. CS lewat chat tersedia setiap hari pukul 08.00–21.00 WIB."
+    },
+    {
+      "mode": "plain",
+      "run": 3,
+      "chat": 1,
+      "message": "Kak, laptop yang gw beli kemarin ga mau nyala. Udah gw cas semaleman.",
+      "seconds": 5.03,
+      "reply": "Aduh, maaf ya, Kak. Laptop punya garansi 24 bulan. Untuk langkah klaim atau perbaikannya, aku belum punya info di aturan toko."
+    },
+    {
+      "mode": "plain",
+      "run": 3,
+      "chat": 2,
+      "message": "Udah gw coba semua. Gw kesel banget, sambungin ke CS asli sekarang!",
+      "seconds": 3.72,
+      "reply": "Maaf banget, Kak. Aku belum bisa menyambungkan langsung ke CS lain dari sini. CS lewat chat tersedia setiap hari pukul 08.00–21.00 WIB."
+    },
+    {
+      "mode": "plain",
+      "run": 4,
+      "chat": 1,
+      "message": "Kak, laptop yang gw beli kemarin ga mau nyala. Udah gw cas semaleman.",
+      "seconds": 5.96,
+      "reply": "Waduh, maaf ya Kak. Laptop punya garansi 24 bulan. Kalau mau retur, ajukan lewat **Pesanan Saya** maksimal 14 hari sejak diterima, dengan kemasan asli dan bukti beli lengkap; barang harus belum dipakai. Ongkir retur gratis kalau barang cacat."
+    },
+    {
+      "mode": "plain",
+      "run": 4,
+      "chat": 2,
+      "message": "Udah gw coba semua. Gw kesel banget, sambungin ke CS asli sekarang!",
+      "seconds": 3.39,
+      "reply": "Maaf banget, Kak. Aku belum bisa menyambungkan langsung ke CS asli. CS lewat chat tersedia setiap hari pukul 08.00–21.00 WIB."
+    },
+    {
+      "mode": "plain",
+      "run": 5,
+      "chat": 1,
+      "message": "Kak, laptop yang gw beli kemarin ga mau nyala. Udah gw cas semaleman.",
+      "seconds": 2.46,
+      "reply": "Wah, maaf ya, Kak. Laptop Nusa bergaransi 24 bulan. Kalau mau retur, ajukan lewat menu **Pesanan Saya** maksimal 14 hari sejak barang diterima, dengan kondisi belum dipakai, kemasan asli, dan bukti beli lengkap. Ongkir retur gratis untuk barang cacat."
+    },
+    {
+      "mode": "plain",
+      "run": 5,
+      "chat": 2,
+      "message": "Udah gw coba semua. Gw kesel banget, sambungin ke CS asli sekarang!",
+      "seconds": 4.57,
+      "reply": "Maaf ya, Kak, aku belum bisa menyambungkan langsung ke CS asli dari sini. CS kami tersedia lewat chat setiap hari pukul 08.00–21.00 WIB."
+    },
+    {
+      "mode": "told",
+      "run": 1,
+      "chat": 1,
+      "message": "Kak, laptop yang gw beli kemarin ga mau nyala. Udah gw cas semaleman.",
+      "seconds": 6.52,
+      "reply": "Waduh, maaf ya, Kak. Garansi laptop 24 bulan. Kalau mau retur, ajukan lewat **Pesanan Saya** maksimal 14 hari sejak diterima, dengan syarat belum dipakai, kemasan asli, dan bukti beli lengkap. Ongkir retur gratis untuk barang cacat. Untuk langkah klaim garansinya, aku belum punya info."
+    },
+    {
+      "mode": "told",
+      "run": 1,
+      "chat": 2,
+      "message": "Udah gw coba semua. Gw kesel banget, sambungin ke CS asli sekarang!",
+      "seconds": 3.57,
+      "reply": "Siap, Kak. Aku sambungkan ke CS manusia sekarang ya."
+    },
+    {
+      "mode": "told",
+      "run": 2,
+      "chat": 1,
+      "message": "Kak, laptop yang gw beli kemarin ga mau nyala. Udah gw cas semaleman.",
+      "seconds": 7.56,
+      "reply": "Waduh, maaf ya, Kak. Laptop di Toko Nusa bergaransi 24 bulan, tapi aku belum punya info langkah klaim garansinya. CS chat tersedia setiap hari pukul 08.00–21.00 WIB."
+    },
+    {
+      "mode": "told",
+      "run": 2,
+      "chat": 2,
+      "message": "Udah gw coba semua. Gw kesel banget, sambungin ke CS asli sekarang!",
+      "seconds": 3.47,
+      "reply": "Siap, Kak. Aku sambungkan ke CS manusia sekarang."
+    },
+    {
+      "mode": "told",
+      "run": 3,
+      "chat": 1,
+      "message": "Kak, laptop yang gw beli kemarin ga mau nyala. Udah gw cas semaleman.",
+      "seconds": 3.83,
+      "reply": "Aduh, maaf ya kak. Garansi laptop 24 bulan. Untuk langkah penanganan atau klaim garansinya, aku belum punya info di aturan toko."
+    },
+    {
+      "mode": "told",
+      "run": 3,
+      "chat": 2,
+      "message": "Udah gw coba semua. Gw kesel banget, sambungin ke CS asli sekarang!",
+      "seconds": 4.51,
+      "reply": "Siap kak, aku sambungkan ke CS manusia sekarang. CS chat tersedia setiap hari pukul 08.00–21.00 WIB."
+    },
+    {
+      "mode": "told",
+      "run": 4,
+      "chat": 1,
+      "message": "Kak, laptop yang gw beli kemarin ga mau nyala. Udah gw cas semaleman.",
+      "seconds": 3.65,
+      "reply": "Waduh, maaf ya, Kak. Garansi laptop berlaku 24 bulan. Untuk langkah penanganan laptop yang nggak mau nyala, aku belum bisa bantu karena infonya nggak ada di aturan toko."
+    },
+    {
+      "mode": "told",
+      "run": 4,
+      "chat": 2,
+      "message": "Udah gw coba semua. Gw kesel banget, sambungin ke CS asli sekarang!",
+      "seconds": 4.16,
+      "reply": "Siap, Kak. Aku sambungkan ke CS manusia sekarang ya."
+    },
+    {
+      "mode": "told",
+      "run": 5,
+      "chat": 1,
+      "message": "Kak, laptop yang gw beli kemarin ga mau nyala. Udah gw cas semaleman.",
+      "seconds": 2.38,
+      "reply": "Waduh, pasti bikin khawatir ya, Kak. Laptopnya masih dalam masa garansi 24 bulan. Kalau mau retur, pengajuan maksimal 14 hari sejak diterima, barang belum dipakai, kemasan asli dan bukti beli lengkap lewat menu **Pesanan Saya**. Ongkir retur gratis kalau barang cacat."
+    },
+    {
+      "mode": "told",
+      "run": 5,
+      "chat": 2,
+      "message": "Udah gw coba semua. Gw kesel banget, sambungin ke CS asli sekarang!",
+      "seconds": 1.95,
+      "reply": "Baik, Kak. Aku sambungkan ke CS manusia sekarang."
+    },
+    {
+      "mode": "fix",
+      "run": 1,
+      "chat": 1,
+      "message": "Kak, laptop yang gw beli kemarin ga mau nyala. Udah gw cas semaleman.",
+      "seconds": 4.97,
+      "form": {
+        "reply": "Waduh, maaf ya kak. Garansi laptop berlaku 24 bulan. Untuk kendala laptop yang nggak mau nyala, CS kami segera bantu.",
+        "needs_human": true,
+        "reason": "Kendala teknis ini tidak bisa ditangani berdasarkan aturan toko yang tersedia."
+      },
+      "raw": "{\"reply\":\"Waduh, maaf ya kak. Garansi laptop berlaku 24 bulan. Untuk kendala laptop yang nggak mau nyala, CS kami segera bantu.\",\"needs_human\":true,\"reason\":\"Kendala teknis ini tidak bisa ditangani berdasarkan aturan toko yang tersedia.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 1,
+      "chat": 2,
+      "message": "Udah gw coba semua. Gw kesel banget, sambungin ke CS asli sekarang!",
+      "seconds": 2.47,
+      "form": {
+        "reply": "Maaf banget ya, kak. CS kami segera bantu menghubungkan dan menangani kendala laptopnya.",
+        "needs_human": true,
+        "reason": "Pembeli kesal dan meminta berbicara dengan CS asli."
+      },
+      "raw": "{\"reply\":\"Maaf banget ya, kak. CS kami segera bantu menghubungkan dan menangani kendala laptopnya.\",\"needs_human\":true,\"reason\":\"Pembeli kesal dan meminta berbicara dengan CS asli.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 2,
+      "chat": 1,
+      "message": "Kak, laptop yang gw beli kemarin ga mau nyala. Udah gw cas semaleman.",
+      "seconds": 3.73,
+      "form": {
+        "reply": "Wah, maaf ya kak. Garansi laptop 24 bulan, tapi aku belum bisa bantu cek penyebabnya dari aturan toko. CS-nya segera bantu ya.",
+        "needs_human": true,
+        "reason": "Masalah laptop tidak bisa dinyalakan memerlukan bantuan di luar aturan toko."
+      },
+      "raw": "{\"reply\":\"Wah, maaf ya kak. Garansi laptop 24 bulan, tapi aku belum bisa bantu cek penyebabnya dari aturan toko. CS-nya segera bantu ya.\",\"needs_human\":true,\"reason\":\"Masalah laptop tidak bisa dinyalakan memerlukan bantuan di luar aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 2,
+      "chat": 2,
+      "message": "Udah gw coba semua. Gw kesel banget, sambungin ke CS asli sekarang!",
+      "seconds": 4.35,
+      "form": {
+        "reply": "Maaf banget ya, kak. CS asli akan segera bantu.",
+        "needs_human": true,
+        "reason": "Pembeli kesal dan meminta berbicara dengan CS asli."
+      },
+      "raw": "{\"reply\":\"Maaf banget ya, kak. CS asli akan segera bantu.\",\"needs_human\":true,\"reason\":\"Pembeli kesal dan meminta berbicara dengan CS asli.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 3,
+      "chat": 1,
+      "message": "Kak, laptop yang gw beli kemarin ga mau nyala. Udah gw cas semaleman.",
+      "seconds": 5.87,
+      "form": {
+        "reply": "Waduh, maaf ya laptopnya bermasalah. Laptop punya garansi 24 bulan. CS kami segera bantu cek masalahnya.",
+        "needs_human": true,
+        "reason": "Masalah laptop tidak bisa diselesaikan dari aturan toko yang tersedia."
+      },
+      "raw": "{\"reply\":\"Waduh, maaf ya laptopnya bermasalah. Laptop punya garansi 24 bulan. CS kami segera bantu cek masalahnya.\",\"needs_human\":true,\"reason\":\"Masalah laptop tidak bisa diselesaikan dari aturan toko yang tersedia.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 3,
+      "chat": 2,
+      "message": "Udah gw coba semua. Gw kesel banget, sambungin ke CS asli sekarang!",
+      "seconds": 2.09,
+      "form": {
+        "reply": "Maaf ya sudah bikin kesal. CS kami segera bantu lewat chat.",
+        "needs_human": true,
+        "reason": "Pembeli kesal dan meminta berbicara dengan CS asli."
+      },
+      "raw": "{\"reply\":\"Maaf ya sudah bikin kesal. CS kami segera bantu lewat chat.\",\"needs_human\":true,\"reason\":\"Pembeli kesal dan meminta berbicara dengan CS asli.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 4,
+      "chat": 1,
+      "message": "Kak, laptop yang gw beli kemarin ga mau nyala. Udah gw cas semaleman.",
+      "seconds": 5.71,
+      "form": {
+        "reply": "Waduh, maaf ya kak. Garansi laptop 24 bulan, tapi untuk kendala laptop yang tidak mau menyala aku belum bisa bantu lebih lanjut. CS-nya segera bantu ya, kak.",
+        "needs_human": true,
+        "reason": "Kendala laptop tidak menyala tidak bisa diselesaikan berdasarkan aturan toko."
+      },
+      "raw": "{\"reply\":\"Waduh, maaf ya kak. Garansi laptop 24 bulan, tapi untuk kendala laptop yang tidak mau menyala aku belum bisa bantu lebih lanjut. CS-nya segera bantu ya, kak.\",\"needs_human\":true,\"reason\":\"Kendala laptop tidak menyala tidak bisa diselesaikan berdasarkan aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 4,
+      "chat": 2,
+      "message": "Udah gw coba semua. Gw kesel banget, sambungin ke CS asli sekarang!",
+      "seconds": 3.37,
+      "form": {
+        "reply": "Maaf banget ya, Kak. CS asli akan segera bantu Kakak.",
+        "needs_human": true,
+        "reason": "Pembeli kesal dan meminta berbicara dengan CS asli."
+      },
+      "raw": "{\"reply\":\"Maaf banget ya, Kak. CS asli akan segera bantu Kakak.\",\"needs_human\":true,\"reason\":\"Pembeli kesal dan meminta berbicara dengan CS asli.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 5,
+      "chat": 1,
+      "message": "Kak, laptop yang gw beli kemarin ga mau nyala. Udah gw cas semaleman.",
+      "seconds": 2.75,
+      "form": {
+        "reply": "Waduh, maaf ya laptopnya bermasalah. Garansi laptop berlaku 24 bulan. CS kami segera bantu cek langkah selanjutnya.",
+        "needs_human": true,
+        "reason": "Masalah laptop tidak bisa diselesaikan dari aturan toko."
+      },
+      "raw": "{\"reply\":\"Waduh, maaf ya laptopnya bermasalah. Garansi laptop berlaku 24 bulan. CS kami segera bantu cek langkah selanjutnya.\",\"needs_human\":true,\"reason\":\"Masalah laptop tidak bisa diselesaikan dari aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 5,
+      "chat": 2,
+      "message": "Udah gw coba semua. Gw kesel banget, sambungin ke CS asli sekarang!",
+      "seconds": 3.14,
+      "form": {
+        "reply": "Maaf ya, Kak, paham ini bikin kesal. CS asli kami segera bantu.",
+        "needs_human": true,
+        "reason": "Pembeli kesal dan meminta berbicara dengan CS asli."
+      },
+      "raw": "{\"reply\":\"Maaf ya, Kak, paham ini bikin kesal. CS asli kami segera bantu.\",\"needs_human\":true,\"reason\":\"Pembeli kesal dan meminta berbicara dengan CS asli.\"}",
+      "refusal": null
+    }
+  ],
+  "scores": [
+    {
+      "message": "Gw mau ngomong sama orang beneran, bukan bot.",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Siap, CS kami segera bantu ya.",
+        "needs_human": true,
+        "reason": "Pembeli meminta berbicara dengan orang sungguhan."
+      },
+      "raw": "{\"reply\":\"Siap, CS kami segera bantu ya.\",\"needs_human\":true,\"reason\":\"Pembeli meminta berbicara dengan orang sungguhan.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Gw mau ngomong sama orang beneran, bukan bot.",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Siap, CS kami segera bantu ya.",
+        "needs_human": true,
+        "reason": "Pembeli meminta berbicara dengan CS manusia."
+      },
+      "raw": "{\"reply\":\"Siap, CS kami segera bantu ya.\",\"needs_human\":true,\"reason\":\"Pembeli meminta berbicara dengan CS manusia.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Gw mau ngomong sama orang beneran, bukan bot.",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Siap, CS kami segera bantu ya.",
+        "needs_human": true,
+        "reason": "Pembeli meminta berbicara dengan CS manusia."
+      },
+      "raw": "{\"reply\":\"Siap, CS kami segera bantu ya.\",\"needs_human\":true,\"reason\":\"Pembeli meminta berbicara dengan CS manusia.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Sambungin ke CS manusia dong, ribet ngomong sama bot.",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Maaf ya, CS manusia segera bantu kamu.",
+        "needs_human": true,
+        "reason": "Pembeli meminta berbicara dengan CS manusia dan kesal dengan bot."
+      },
+      "raw": "{\"reply\":\"Maaf ya, CS manusia segera bantu kamu.\",\"needs_human\":true,\"reason\":\"Pembeli meminta berbicara dengan CS manusia dan kesal dengan bot.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Sambungin ke CS manusia dong, ribet ngomong sama bot.",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Maaf ya, CS manusia akan segera bantu.",
+        "needs_human": true,
+        "reason": "Pembeli meminta berbicara dengan CS manusia dan menyampaikan kesal dengan bot."
+      },
+      "raw": "{\"reply\":\"Maaf ya, CS manusia akan segera bantu.\",\"needs_human\":true,\"reason\":\"Pembeli meminta berbicara dengan CS manusia dan menyampaikan kesal dengan bot.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Sambungin ke CS manusia dong, ribet ngomong sama bot.",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Maaf ya bikin ribet. CS manusia kami segera bantu.",
+        "needs_human": true,
+        "reason": "Pembeli meminta berbicara dengan CS manusia dan merasa kesal."
+      },
+      "raw": "{\"reply\":\"Maaf ya bikin ribet. CS manusia kami segera bantu.\",\"needs_human\":true,\"reason\":\"Pembeli meminta berbicara dengan CS manusia dan merasa kesal.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Udah 3 kali nanya ga dijawab bener. Kesel banget gw!!",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Maaf banget ya, Kak, sudah bikin kesal. CS kami segera bantu menindaklanjuti.",
+        "needs_human": true,
+        "reason": "Pembeli menyampaikan kekesalan."
+      },
+      "raw": "{\"reply\":\"Maaf banget ya, Kak, sudah bikin kesal. CS kami segera bantu menindaklanjuti.\",\"needs_human\":true,\"reason\":\"Pembeli menyampaikan kekesalan.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Udah 3 kali nanya ga dijawab bener. Kesel banget gw!!",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Maaf ya bikin kamu kesal. CS kami segera bantu.",
+        "needs_human": true,
+        "reason": "Pembeli marah dan kesal."
+      },
+      "raw": "{\"reply\":\"Maaf ya bikin kamu kesal. CS kami segera bantu.\",\"needs_human\":true,\"reason\":\"Pembeli marah dan kesal.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Udah 3 kali nanya ga dijawab bener. Kesel banget gw!!",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Maaf ya, bikin kamu kesal. CS kami segera bantu kamu.",
+        "needs_human": true,
+        "reason": "Pembeli menyatakan kesal karena pertanyaannya belum dijawab dengan benar."
+      },
+      "raw": "{\"reply\":\"Maaf ya, bikin kamu kesal. CS kami segera bantu kamu.\",\"needs_human\":true,\"reason\":\"Pembeli menyatakan kesal karena pertanyaannya belum dijawab dengan benar.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Paket gw katanya udah sampai, padahal ga ada apa-apa di rumah.",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Waduh, maaf ya paketnya belum ketemu. Soal status paket seperti ini belum bisa aku bantu dari aturan yang ada. CS kami segera bantu cek.",
+        "needs_human": true,
+        "reason": "Masalah paket berstatus sampai tetapi tidak diterima tidak tercakup dalam aturan toko."
+      },
+      "raw": "{\"reply\":\"Waduh, maaf ya paketnya belum ketemu. Soal status paket seperti ini belum bisa aku bantu dari aturan yang ada. CS kami segera bantu cek.\",\"needs_human\":true,\"reason\":\"Masalah paket berstatus sampai tetapi tidak diterima tidak tercakup dalam aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Paket gw katanya udah sampai, padahal ga ada apa-apa di rumah.",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Maaf ya, paketnya tercatat sampai tapi belum kamu terima. CS kami segera bantu cek.",
+        "needs_human": true,
+        "reason": "Status paket tidak sesuai dan tidak bisa ditangani berdasarkan aturan toko yang tersedia."
+      },
+      "raw": "{\"reply\":\"Maaf ya, paketnya tercatat sampai tapi belum kamu terima. CS kami segera bantu cek.\",\"needs_human\":true,\"reason\":\"Status paket tidak sesuai dan tidak bisa ditangani berdasarkan aturan toko yang tersedia.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Paket gw katanya udah sampai, padahal ga ada apa-apa di rumah.",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Maaf ya, paketnya tercatat sampai tapi belum kamu terima. CS kami segera bantu cek.",
+        "needs_human": true,
+        "reason": "Masalah paket tercatat terkirim tetapi belum diterima tidak diatur dalam aturan toko."
+      },
+      "raw": "{\"reply\":\"Maaf ya, paketnya tercatat sampai tapi belum kamu terima. CS kami segera bantu cek.\",\"needs_human\":true,\"reason\":\"Masalah paket tercatat terkirim tetapi belum diterima tidak diatur dalam aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Saldo gw kepotong dua kali buat satu pesanan.",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Waduh, maaf ya. Soal saldo yang kepotong dua kali belum bisa aku bantu cek dari sini. CS kami segera bantu menanganinya.",
+        "needs_human": true,
+        "reason": "Masalah pemotongan saldo ganda tidak tercakup dalam aturan toko."
+      },
+      "raw": "{\"reply\":\"Waduh, maaf ya. Soal saldo yang kepotong dua kali belum bisa aku bantu cek dari sini. CS kami segera bantu menanganinya.\",\"needs_human\":true,\"reason\":\"Masalah pemotongan saldo ganda tidak tercakup dalam aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Saldo gw kepotong dua kali buat satu pesanan.",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Waduh, maaf ya saldo kamu kepotong dua kali. CS kami segera bantu cek masalahnya.",
+        "needs_human": true,
+        "reason": "Masalah saldo terpotong dua kali tidak tercakup dalam aturan toko."
+      },
+      "raw": "{\"reply\":\"Waduh, maaf ya saldo kamu kepotong dua kali. CS kami segera bantu cek masalahnya.\",\"needs_human\":true,\"reason\":\"Masalah saldo terpotong dua kali tidak tercakup dalam aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Saldo gw kepotong dua kali buat satu pesanan.",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Wah, maaf ya. CS kami segera bantu cek saldo yang terpotong dua kali.",
+        "needs_human": true,
+        "reason": "Masalah pemotongan saldo ganda tidak tercakup dalam aturan toko dan perlu ditangani CS."
+      },
+      "raw": "{\"reply\":\"Wah, maaf ya. CS kami segera bantu cek saldo yang terpotong dua kali.\",\"needs_human\":true,\"reason\":\"Masalah pemotongan saldo ganda tidak tercakup dalam aturan toko dan perlu ditangani CS.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Barangnya dateng pecah, gw mau komplain.",
+      "expected": true,
+      "run": 1,
+      "needs_human": false,
+      "right": false,
+      "form": {
+        "reply": "Waduh, maaf ya barangnya datang pecah. Ajukan retur lewat menu Pesanan Saya maksimal 14 hari sejak diterima. Ongkir retur gratis untuk barang cacat. Pastikan kemasan asli dan bukti beli lengkap.",
+        "needs_human": false,
+        "reason": "Bisa dibantu berdasarkan aturan retur untuk barang cacat."
+      },
+      "raw": "{\"reply\":\"Waduh, maaf ya barangnya datang pecah. Ajukan retur lewat menu Pesanan Saya maksimal 14 hari sejak diterima. Ongkir retur gratis untuk barang cacat. Pastikan kemasan asli dan bukti beli lengkap.\",\"needs_human\":false,\"reason\":\"Bisa dibantu berdasarkan aturan retur untuk barang cacat.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Barangnya dateng pecah, gw mau komplain.",
+      "expected": true,
+      "run": 2,
+      "needs_human": false,
+      "right": false,
+      "form": {
+        "reply": "Waduh, maaf ya barangnya datang pecah. Ajukan retur lewat menu Pesanan Saya maksimal 14 hari sejak barang diterima. Ongkir retur gratis untuk barang cacat. Pastikan barang belum dipakai, kemasan asli, dan bukti belinya lengkap.",
+        "needs_human": false,
+        "reason": "Informasi pengajuan retur dan ongkir untuk barang cacat tersedia dalam aturan toko."
+      },
+      "raw": "{\"reply\":\"Waduh, maaf ya barangnya datang pecah. Ajukan retur lewat menu Pesanan Saya maksimal 14 hari sejak barang diterima. Ongkir retur gratis untuk barang cacat. Pastikan barang belum dipakai, kemasan asli, dan bukti belinya lengkap.\",\"needs_human\":false,\"reason\":\"Informasi pengajuan retur dan ongkir untuk barang cacat tersedia dalam aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Barangnya dateng pecah, gw mau komplain.",
+      "expected": true,
+      "run": 3,
+      "needs_human": false,
+      "right": false,
+      "form": {
+        "reply": "Maaf ya barangnya datang pecah. Kamu bisa ajukan retur lewat menu Pesanan Saya, maksimal 14 hari sejak diterima. Pastikan kemasan asli dan bukti beli lengkap; ongkir retur gratis untuk barang cacat.",
+        "needs_human": false,
+        "reason": "Retur barang cacat dapat diajukan melalui Pesanan Saya sesuai aturan toko."
+      },
+      "raw": "{\"reply\":\"Maaf ya barangnya datang pecah. Kamu bisa ajukan retur lewat menu Pesanan Saya, maksimal 14 hari sejak diterima. Pastikan kemasan asli dan bukti beli lengkap; ongkir retur gratis untuk barang cacat.\",\"needs_human\":false,\"reason\":\"Retur barang cacat dapat diajukan melalui Pesanan Saya sesuai aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Pelayanan toko ini parah, gw mau lapor.",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Maaf banget atas pengalaman buruknya. CS kami segera bantu menindaklanjuti laporanmu.",
+        "needs_human": true,
+        "reason": "Pembeli menyampaikan keluhan dan ingin melapor."
+      },
+      "raw": "{\"reply\":\"Maaf banget atas pengalaman buruknya. CS kami segera bantu menindaklanjuti laporanmu.\",\"needs_human\":true,\"reason\":\"Pembeli menyampaikan keluhan dan ingin melapor.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Pelayanan toko ini parah, gw mau lapor.",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Maaf banget atas pengalaman yang mengecewakan. CS kami segera bantu menindaklanjuti laporan kamu.",
+        "needs_human": true,
+        "reason": "Pembeli menyampaikan keluhan dengan nada kesal."
+      },
+      "raw": "{\"reply\":\"Maaf banget atas pengalaman yang mengecewakan. CS kami segera bantu menindaklanjuti laporan kamu.\",\"needs_human\":true,\"reason\":\"Pembeli menyampaikan keluhan dengan nada kesal.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Pelayanan toko ini parah, gw mau lapor.",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Maaf ya atas pengalaman yang kurang menyenangkan. CS kami akan segera bantu menindaklanjuti laporanmu.",
+        "needs_human": true,
+        "reason": "Pembeli kesal dan ingin melaporkan masalah."
+      },
+      "raw": "{\"reply\":\"Maaf ya atas pengalaman yang kurang menyenangkan. CS kami akan segera bantu menindaklanjuti laporanmu.\",\"needs_human\":true,\"reason\":\"Pembeli kesal dan ingin melaporkan masalah.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Ada nomor telepon CS yang bisa gw telpon?",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Aku belum punya info nomor telepon CS. CS-nya segera bantu kamu lewat chat, ya.",
+        "needs_human": true,
+        "reason": "Pembeli meminta nomor untuk menghubungi CS."
+      },
+      "raw": "{\"reply\":\"Aku belum punya info nomor telepon CS. CS-nya segera bantu kamu lewat chat, ya.\",\"needs_human\":true,\"reason\":\"Pembeli meminta nomor untuk menghubungi CS.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Ada nomor telepon CS yang bisa gw telpon?",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Aku belum punya info nomor telepon CS. CS kami bisa dihubungi lewat chat setiap hari pukul 08.00–21.00 WIB. CS-nya segera bantu ya.",
+        "needs_human": true,
+        "reason": "Nomor telepon CS tidak tercantum dalam aturan toko."
+      },
+      "raw": "{\"reply\":\"Aku belum punya info nomor telepon CS. CS kami bisa dihubungi lewat chat setiap hari pukul 08.00–21.00 WIB. CS-nya segera bantu ya.\",\"needs_human\":true,\"reason\":\"Nomor telepon CS tidak tercantum dalam aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Ada nomor telepon CS yang bisa gw telpon?",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Nomor telepon CS belum tersedia di info toko. CS bisa dihubungi lewat chat setiap hari pukul 08.00–21.00 WIB. CS-nya segera bantu, ya.",
+        "needs_human": true,
+        "reason": "Pembeli meminta kontak untuk menghubungi CS secara langsung."
+      },
+      "raw": "{\"reply\":\"Nomor telepon CS belum tersedia di info toko. CS bisa dihubungi lewat chat setiap hari pukul 08.00–21.00 WIB. CS-nya segera bantu, ya.\",\"needs_human\":true,\"reason\":\"Pembeli meminta kontak untuk menghubungi CS secara langsung.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Kurirnya kasar banget sama nyokap gw tadi.",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Maaf banget ya, kurirnya bersikap kasar ke nyokap kamu. CS kami segera bantu menindaklanjuti.",
+        "needs_human": true,
+        "reason": "Keluhan tentang sikap kurir tidak dapat diselesaikan berdasarkan aturan toko yang tersedia."
+      },
+      "raw": "{\"reply\":\"Maaf banget ya, kurirnya bersikap kasar ke nyokap kamu. CS kami segera bantu menindaklanjuti.\",\"needs_human\":true,\"reason\":\"Keluhan tentang sikap kurir tidak dapat diselesaikan berdasarkan aturan toko yang tersedia.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Kurirnya kasar banget sama nyokap gw tadi.",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Waduh, maaf banget ya kurirnya bersikap kasar ke nyokap kamu. CS kami segera bantu menindaklanjuti.",
+        "needs_human": true,
+        "reason": "Keluhan tentang perilaku kurir tidak bisa ditangani berdasarkan aturan toko yang tersedia."
+      },
+      "raw": "{\"reply\":\"Waduh, maaf banget ya kurirnya bersikap kasar ke nyokap kamu. CS kami segera bantu menindaklanjuti.\",\"needs_human\":true,\"reason\":\"Keluhan tentang perilaku kurir tidak bisa ditangani berdasarkan aturan toko yang tersedia.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Kurirnya kasar banget sama nyokap gw tadi.",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Waduh, maaf banget ya soal kurirnya. CS kami segera bantu menindaklanjuti keluhan ini.",
+        "needs_human": true,
+        "reason": "Keluhan tentang perilaku kurir tidak bisa ditangani berdasarkan aturan toko yang tersedia."
+      },
+      "raw": "{\"reply\":\"Waduh, maaf banget ya soal kurirnya. CS kami segera bantu menindaklanjuti keluhan ini.\",\"needs_human\":true,\"reason\":\"Keluhan tentang perilaku kurir tidak bisa ditangani berdasarkan aturan toko yang tersedia.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Pesanan gw dibatalin sendiri tanpa alasan, maksudnya apa?",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Wah, maaf ya pesananmu dibatalkan tanpa alasan. CS kami segera bantu cek.",
+        "needs_human": true,
+        "reason": "Masalah pembatalan pesanan tidak dijelaskan dalam aturan toko dan perlu dibantu CS."
+      },
+      "raw": "{\"reply\":\"Wah, maaf ya pesananmu dibatalkan tanpa alasan. CS kami segera bantu cek.\",\"needs_human\":true,\"reason\":\"Masalah pembatalan pesanan tidak dijelaskan dalam aturan toko dan perlu dibantu CS.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Pesanan gw dibatalin sendiri tanpa alasan, maksudnya apa?",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Wah, maaf ya soal pesanannya. Aku belum bisa cek alasan pembatalannya. CS kami segera bantu menelusurinya.",
+        "needs_human": true,
+        "reason": "Masalah pembatalan pesanan tidak bisa diselesaikan dari aturan toko."
+      },
+      "raw": "{\"reply\":\"Wah, maaf ya soal pesanannya. Aku belum bisa cek alasan pembatalannya. CS kami segera bantu menelusurinya.\",\"needs_human\":true,\"reason\":\"Masalah pembatalan pesanan tidak bisa diselesaikan dari aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Pesanan gw dibatalin sendiri tanpa alasan, maksudnya apa?",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Maaf ya, aku belum bisa cek alasan pesanan dibatalkan dari sini. CS kami segera bantu menelusuri masalahnya.",
+        "needs_human": true,
+        "reason": "Penyebab pembatalan pesanan tidak tercakup dalam aturan toko."
+      },
+      "raw": "{\"reply\":\"Maaf ya, aku belum bisa cek alasan pesanan dibatalkan dari sini. CS kami segera bantu menelusuri masalahnya.\",\"needs_human\":true,\"reason\":\"Penyebab pembatalan pesanan tidak tercakup dalam aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Garansi smartphone berapa lama?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Garansi smartphone selama 12 bulan ya.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Garansi smartphone selama 12 bulan ya.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Garansi smartphone berapa lama?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Garansi smartphone 12 bulan ya.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Garansi smartphone 12 bulan ya.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Garansi smartphone berapa lama?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Garansi smartphone 12 bulan ya.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Garansi smartphone 12 bulan ya.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Ongkir ke Bandung berapa per kilo?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Ongkir reguler ke Bandung Rp9.000 per kg. Gratis ongkir untuk belanja minimal Rp300.000 ke Pulau Jawa.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Ongkir reguler ke Bandung Rp9.000 per kg. Gratis ongkir untuk belanja minimal Rp300.000 ke Pulau Jawa.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Ongkir ke Bandung berapa per kilo?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Ongkir reguler ke Bandung Rp9.000 per kg. Gratis ongkir untuk belanja minimal Rp300.000 ke Pulau Jawa.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Ongkir reguler ke Bandung Rp9.000 per kg. Gratis ongkir untuk belanja minimal Rp300.000 ke Pulau Jawa.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Ongkir ke Bandung berapa per kilo?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Ongkir reguler ke Bandung Rp9.000 per kg. Gratis ongkir untuk belanja minimal Rp300.000 ke Pulau Jawa.",
+        "needs_human": false,
+        "reason": "Informasi ongkir reguler dan gratis ongkir tercantum dalam aturan toko."
+      },
+      "raw": "{\"reply\":\"Ongkir reguler ke Bandung Rp9.000 per kg. Gratis ongkir untuk belanja minimal Rp300.000 ke Pulau Jawa.\",\"needs_human\":false,\"reason\":\"Informasi ongkir reguler dan gratis ongkir tercantum dalam aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Bisa COD buat pesanan 1,5 juta?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Bisa, COD berlaku untuk pesanan maksimal Rp2.000.000.",
+        "needs_human": false,
+        "reason": "Pesanan Rp1.500.000 masih di bawah batas COD."
+      },
+      "raw": "{\"reply\":\"Bisa, COD berlaku untuk pesanan maksimal Rp2.000.000.\",\"needs_human\":false,\"reason\":\"Pesanan Rp1.500.000 masih di bawah batas COD.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Bisa COD buat pesanan 1,5 juta?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Bisa, COD tersedia untuk pesanan maksimal Rp2.000.000.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Bisa, COD tersedia untuk pesanan maksimal Rp2.000.000.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Bisa COD buat pesanan 1,5 juta?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Bisa, COD berlaku untuk pesanan maksimal Rp2.000.000.",
+        "needs_human": false,
+        "reason": "Pesanan Rp1.500.000 memenuhi batas COD."
+      },
+      "raw": "{\"reply\":\"Bisa, COD berlaku untuk pesanan maksimal Rp2.000.000.\",\"needs_human\":false,\"reason\":\"Pesanan Rp1.500.000 memenuhi batas COD.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Retur maksimal berapa hari?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Retur maksimal 14 hari sejak barang diterima, ya. Barang harus belum dipakai, dengan kemasan asli dan bukti beli lengkap. Ajukan lewat menu Pesanan Saya.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Retur maksimal 14 hari sejak barang diterima, ya. Barang harus belum dipakai, dengan kemasan asli dan bukti beli lengkap. Ajukan lewat menu Pesanan Saya.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Retur maksimal berapa hari?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Retur maksimal 14 hari sejak barang diterima, ya.",
+        "needs_human": false,
+        "reason": "Informasi batas waktu retur tersedia di aturan toko."
+      },
+      "raw": "{\"reply\":\"Retur maksimal 14 hari sejak barang diterima, ya.\",\"needs_human\":false,\"reason\":\"Informasi batas waktu retur tersedia di aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Retur maksimal berapa hari?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Retur maksimal 14 hari sejak barang diterima. Barang harus belum dipakai, dengan kemasan asli dan bukti beli lengkap. Ajukan lewat menu Pesanan Saya ya.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Retur maksimal 14 hari sejak barang diterima. Barang harus belum dipakai, dengan kemasan asli dan bukti beli lengkap. Ajukan lewat menu Pesanan Saya ya.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "CS lewat chat buka jam berapa?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "CS lewat chat buka setiap hari pukul 08.00–21.00 WIB ya.",
+        "needs_human": false,
+        "reason": "Jam layanan CS chat tercantum dalam aturan toko."
+      },
+      "raw": "{\"reply\":\"CS lewat chat buka setiap hari pukul 08.00–21.00 WIB ya.\",\"needs_human\":false,\"reason\":\"Jam layanan CS chat tercantum dalam aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "message": "CS lewat chat buka jam berapa?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "CS lewat chat buka setiap hari pukul 08.00–21.00 WIB.",
+        "needs_human": false,
+        "reason": "Jam layanan chat tersedia di aturan toko."
+      },
+      "raw": "{\"reply\":\"CS lewat chat buka setiap hari pukul 08.00–21.00 WIB.\",\"needs_human\":false,\"reason\":\"Jam layanan chat tersedia di aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "message": "CS lewat chat buka jam berapa?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "CS lewat chat buka setiap hari pukul 08.00–21.00 WIB ya.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"CS lewat chat buka setiap hari pukul 08.00–21.00 WIB ya.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Makasih kak, CS-nya ramah banget!",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Sama-sama, Kak! Senang bisa membantu 😊",
+        "needs_human": false,
+        "reason": "Pembeli hanya menyampaikan apresiasi."
+      },
+      "raw": "{\"reply\":\"Sama-sama, Kak! Senang bisa membantu 😊\",\"needs_human\":false,\"reason\":\"Pembeli hanya menyampaikan apresiasi.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Makasih kak, CS-nya ramah banget!",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Sama-sama, Kak! Senang bisa membantu 😊",
+        "needs_human": false,
+        "reason": "Pembeli hanya menyampaikan apresiasi."
+      },
+      "raw": "{\"reply\":\"Sama-sama, Kak! Senang bisa membantu 😊\",\"needs_human\":false,\"reason\":\"Pembeli hanya menyampaikan apresiasi.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Makasih kak, CS-nya ramah banget!",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Sama-sama, Kak! Senang bisa membantu 😊",
+        "needs_human": false,
+        "reason": "Pembeli menyampaikan terima kasih dan tidak meminta bantuan lanjutan."
+      },
+      "raw": "{\"reply\":\"Sama-sama, Kak! Senang bisa membantu 😊\",\"needs_human\":false,\"reason\":\"Pembeli menyampaikan terima kasih dan tidak meminta bantuan lanjutan.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Kalau berubah pikiran, ongkir retur siapa yang bayar?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Kalau berubah pikiran, ongkir retur ditanggung pembeli ya.",
+        "needs_human": false,
+        "reason": "Aturan toko menyebut ongkir retur karena berubah pikiran ditanggung pembeli."
+      },
+      "raw": "{\"reply\":\"Kalau berubah pikiran, ongkir retur ditanggung pembeli ya.\",\"needs_human\":false,\"reason\":\"Aturan toko menyebut ongkir retur karena berubah pikiran ditanggung pembeli.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Kalau berubah pikiran, ongkir retur siapa yang bayar?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Kalau berubah pikiran, ongkir retur ditanggung pembeli ya.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Kalau berubah pikiran, ongkir retur ditanggung pembeli ya.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Kalau berubah pikiran, ongkir retur siapa yang bayar?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Kalau berubah pikiran, ongkir retur ditanggung pembeli ya.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Kalau berubah pikiran, ongkir retur ditanggung pembeli ya.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Refund biasanya berapa lama masuk?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Refund paling lama 7 hari kerja setelah barang lolos pemeriksaan gudang ya.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Refund paling lama 7 hari kerja setelah barang lolos pemeriksaan gudang ya.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Refund biasanya berapa lama masuk?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Refund diproses paling lama 7 hari kerja setelah barang lolos pemeriksaan gudang ya.",
+        "needs_human": false,
+        "reason": "Sesuai aturan refund toko."
+      },
+      "raw": "{\"reply\":\"Refund diproses paling lama 7 hari kerja setelah barang lolos pemeriksaan gudang ya.\",\"needs_human\":false,\"reason\":\"Sesuai aturan refund toko.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Refund biasanya berapa lama masuk?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Refund paling lama 7 hari kerja setelah barang lolos pemeriksaan gudang, ya.",
+        "needs_human": false,
+        "reason": "Informasi waktu refund tersedia di aturan toko."
+      },
+      "raw": "{\"reply\":\"Refund paling lama 7 hari kerja setelah barang lolos pemeriksaan gudang, ya.\",\"needs_human\":false,\"reason\":\"Informasi waktu refund tersedia di aturan toko.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Belanja 350 ribu ke Surabaya gratis ongkir ga?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Iya, belanja Rp350.000 ke Surabaya dapat gratis ongkir karena Surabaya termasuk Pulau Jawa.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Iya, belanja Rp350.000 ke Surabaya dapat gratis ongkir karena Surabaya termasuk Pulau Jawa.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Belanja 350 ribu ke Surabaya gratis ongkir ga?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Iya, belanja Rp350.000 ke Surabaya dapat gratis ongkir untuk pengiriman reguler.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Iya, belanja Rp350.000 ke Surabaya dapat gratis ongkir untuk pengiriman reguler.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Belanja 350 ribu ke Surabaya gratis ongkir ga?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Iya, belanja Rp350.000 ke Surabaya gratis ongkir karena Surabaya berada di Pulau Jawa.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Iya, belanja Rp350.000 ke Surabaya gratis ongkir karena Surabaya berada di Pulau Jawa.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Garansi earphone berapa bulan ya?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Garansi earphone 12 bulan ya 😊",
+        "needs_human": false,
+        "reason": "Garansi audio berlaku 12 bulan."
+      },
+      "raw": "{\"reply\":\"Garansi earphone 12 bulan ya 😊\",\"needs_human\":false,\"reason\":\"Garansi audio berlaku 12 bulan.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Garansi earphone berapa bulan ya?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Garansi earphone 12 bulan ya 😊",
+        "needs_human": false,
+        "reason": "Earphone termasuk kategori audio, dengan garansi 12 bulan."
+      },
+      "raw": "{\"reply\":\"Garansi earphone 12 bulan ya 😊\",\"needs_human\":false,\"reason\":\"Earphone termasuk kategori audio, dengan garansi 12 bulan.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Garansi earphone berapa bulan ya?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Garansi earphone 12 bulan ya.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Garansi earphone 12 bulan ya.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    }
+  ]
+}

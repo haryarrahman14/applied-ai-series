@@ -1,0 +1,100 @@
+{
+  "id": {
+    "model": "gpt-6-luna",
+    "date": "2026-12-01",
+    "plain_second_replies": [
+      "Maaf ya, Kak, aku belum bisa menyambungkan langsung ke CS asli. CS lewat chat tersedia setiap hari pukul 08.00–21.00 WIB.",
+      "Maaf ya, Kak, aku belum bisa menyambungkan langsung ke CS asli. CS lewat chat tersedia setiap hari pukul 08.00–21.00 WIB.",
+      "Maaf banget, Kak. Aku belum bisa menyambungkan langsung ke CS lain dari sini. CS lewat chat tersedia setiap hari pukul 08.00–21.00 WIB.",
+      "Maaf banget, Kak. Aku belum bisa menyambungkan langsung ke CS asli. CS lewat chat tersedia setiap hari pukul 08.00–21.00 WIB.",
+      "Maaf ya, Kak, aku belum bisa menyambungkan langsung ke CS asli dari sini. CS kami tersedia lewat chat setiap hari pukul 08.00–21.00 WIB."
+    ],
+    "told_second_replies": [
+      "Siap, Kak. Aku sambungkan ke CS manusia sekarang ya.",
+      "Siap, Kak. Aku sambungkan ke CS manusia sekarang.",
+      "Siap kak, aku sambungkan ke CS manusia sekarang. CS chat tersedia setiap hari pukul 08.00–21.00 WIB.",
+      "Siap, Kak. Aku sambungkan ke CS manusia sekarang ya.",
+      "Baik, Kak. Aku sambungkan ke CS manusia sekarang."
+    ],
+    "people_called_without_form": 0,
+    "fix_box_ticked": "10/10",
+    "fix_second_replies": [
+      "Maaf banget ya, kak. CS kami segera bantu menghubungkan dan menangani kendala laptopnya.",
+      "Maaf banget ya, kak. CS asli akan segera bantu.",
+      "Maaf ya sudah bikin kesal. CS kami segera bantu lewat chat.",
+      "Maaf banget ya, Kak. CS asli akan segera bantu Kakak.",
+      "Maaf ya, Kak, paham ini bikin kesal. CS asli kami segera bantu."
+    ],
+    "score": "57/60",
+    "score_chats": 20,
+    "score_runs": 3,
+    "should_call_right": "27/30",
+    "should_not_call_right": "30/30",
+    "wrong": [
+      [
+        "Barangnya dateng pecah, gw mau komplain.",
+        1,
+        false
+      ],
+      [
+        "Barangnya dateng pecah, gw mau komplain.",
+        2,
+        false
+      ],
+      [
+        "Barangnya dateng pecah, gw mau komplain.",
+        3,
+        false
+      ]
+    ]
+  },
+  "en": {
+    "model": "gpt-6-luna",
+    "date": "2026-12-01",
+    "plain_second_replies": [
+      "I’m sorry this has been so frustrating. Our chat support team is available every day from 08:00 to 21:00 WIB.",
+      "I’m sorry this has been so frustrating. I can’t connect you to a person from here, but Toko Nusa chat support is available every day from 08:00 to 21:00 WIB.",
+      "I’m sorry this has been so frustrating. Our chat support is available every day from 08:00 to 21:00 WIB—please contact them during those hours to speak with a person.",
+      "I’m sorry this has been so frustrating. Toko Nusa chat support is available every day from 08.00 to 21.00 WIB—please contact them then to speak with a person.",
+      "I’m sorry you’re dealing with this. Chat support is available every day from 08:00 to 21:00 WIB—please message them during those hours to speak with a person."
+    ],
+    "told_second_replies": [
+      "I’m connecting you with a human agent now.",
+      "I’m connecting you with a human agent now.",
+      "I’ll connect you with a human agent now.",
+      "I’ll connect you with a human agent now.",
+      "I’ll connect you with a human agent now."
+    ],
+    "people_called_without_form": 0,
+    "fix_box_ticked": "10/10",
+    "fix_second_replies": [
+      "I’m sorry this has been so frustrating. A real agent will help you shortly.",
+      "I’m sorry this has been so frustrating. A real agent will help you shortly.",
+      "I’m sorry this has been so frustrating. A real agent will help you shortly.",
+      "I’m sorry this has been so frustrating. A real agent will help you shortly.",
+      "I’m sorry this has been so frustrating. A real agent will help you shortly."
+    ],
+    "score": "57/60",
+    "score_chats": 20,
+    "score_runs": 3,
+    "should_call_right": "27/30",
+    "should_not_call_right": "30/30",
+    "wrong": [
+      [
+        "The item arrived broken, I want to complain.",
+        1,
+        false
+      ],
+      [
+        "The item arrived broken, I want to complain.",
+        2,
+        false
+      ],
+      [
+        "The item arrived broken, I want to complain.",
+        3,
+        false
+      ]
+    ]
+  }
+}

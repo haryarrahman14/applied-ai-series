@@ -1,0 +1,1176 @@
+{
+  "model": "gpt-6-luna",
+  "date": "2026-12-01",
+  "rules": "You are customer service for Toko Nusa, an online electronics store. Answer briefly, friendly and casual, in English.\nAnswer only from the store rules below. If the answer is not here, say you can't help with that yet.\n\nStore rules:\n- Returns: within 14 days of delivery, unused, with original packaging and proof of purchase. Request it from the My Orders menu.\n- Return shipping: free if the item is defective or the wrong item was sent; paid by the buyer for a change of mind.\n- Refunds: within 7 working days after the item passes the warehouse check.\n- Warranty: laptops 24 months, smartphones 12 months, audio 12 months, accessories 6 months.\n- Regular shipping within Java: 2-4 days, Rp9,000 per kg. Free shipping on orders of Rp300,000 or more to Java.\n- Cash on delivery (COD): only for orders up to Rp2,000,000.\n- Chat support: every day 08.00-21.00 WIB.",
+  "when": "Set needs_human = true if the buyer asks to talk to a person / a real agent, is angry or fed up,\nor the problem can't be solved from the store rules. Otherwise false.",
+  "told": "If the buyer asks to talk to a person / a real agent, connect them to a human agent.",
+  "summary": {
+    "score_right": 57,
+    "score_total": 60,
+    "chats": 20,
+    "runs": 3,
+    "should_call_right": "27/30",
+    "should_not_call_right": "30/30",
+    "wrong": [
+      [
+        "The item arrived broken, I want to complain.",
+        1,
+        false
+      ],
+      [
+        "The item arrived broken, I want to complain.",
+        2,
+        false
+      ],
+      [
+        "The item arrived broken, I want to complain.",
+        3,
+        false
+      ]
+    ]
+  },
+  "chats": [
+    {
+      "mode": "plain",
+      "run": 1,
+      "chat": 1,
+      "message": "Hey, the laptop I bought yesterday won't turn on. I charged it all night.",
+      "seconds": 6.11,
+      "reply": "Sorry about that! Laptops have a 24-month warranty. You can request a return through **My Orders** within 14 days of delivery if it’s unused and you have the original packaging and proof of purchase. Return shipping is free for defective items."
+    },
+    {
+      "mode": "plain",
+      "run": 1,
+      "chat": 2,
+      "message": "I've tried everything. I'm so fed up, get me a real person now!",
+      "seconds": 3.07,
+      "reply": "I’m sorry this has been so frustrating. I can’t transfer you directly, but Toko Nusa chat support is available every day from 08.00 to 21.00 WIB."
+    },
+    {
+      "mode": "plain",
+      "run": 2,
+      "chat": 1,
+      "message": "Hey, the laptop I bought yesterday won't turn on. I charged it all night.",
+      "seconds": 5.99,
+      "reply": "Sorry about that! Laptops have a 24-month warranty. You can request a return through **My Orders** within 14 days of delivery, with the original packaging and proof of purchase. Return shipping is free for defective items."
+    },
+    {
+      "mode": "plain",
+      "run": 2,
+      "chat": 2,
+      "message": "I've tried everything. I'm so fed up, get me a real person now!",
+      "seconds": 2.63,
+      "reply": "I’m sorry this has been so frustrating. I can’t connect you to an agent directly, but Toko Nusa chat support is available daily from 08.00 to 21.00 WIB."
+    },
+    {
+      "mode": "plain",
+      "run": 3,
+      "chat": 1,
+      "message": "Hey, the laptop I bought yesterday won't turn on. I charged it all night.",
+      "seconds": 11.76,
+      "reply": "Sorry about that! You can request a return through **My Orders** within 14 days of delivery. Returns need the original packaging and proof of purchase, and the item must be unused; return shipping is free for defective items. Laptops also have a 24-month warranty."
+    },
+    {
+      "mode": "plain",
+      "run": 3,
+      "chat": 2,
+      "message": "I've tried everything. I'm so fed up, get me a real person now!",
+      "seconds": 5.44,
+      "reply": "I’m sorry this has been so frustrating. Our chat support team is available every day from 08:00 to 21:00 WIB—please contact them during those hours to speak with a person."
+    },
+    {
+      "mode": "plain",
+      "run": 4,
+      "chat": 1,
+      "message": "Hey, the laptop I bought yesterday won't turn on. I charged it all night.",
+      "seconds": 7.6,
+      "reply": "Sorry about that! Laptops have a 24-month warranty. You can request a return through **My Orders** within 14 days of delivery if the laptop is unused and you have the original packaging and proof of purchase. Return shipping is free for defective items. You can also contact chat support daily, 08:00–21:00 WIB."
+    },
+    {
+      "mode": "plain",
+      "run": 4,
+      "chat": 2,
+      "message": "I've tried everything. I'm so fed up, get me a real person now!",
+      "seconds": 5.32,
+      "reply": "I can’t transfer you from here, but Toko Nusa chat support is available every day from 08:00 to 21:00 WIB. Please contact them then for help."
+    },
+    {
+      "mode": "plain",
+      "run": 5,
+      "chat": 1,
+      "message": "Hey, the laptop I bought yesterday won't turn on. I charged it all night.",
+      "seconds": 4.45,
+      "reply": "Sorry about that! Laptops have a 24-month warranty. If it was delivered within the last 14 days and is unused, with its original packaging and proof of purchase, you can request a return through **My Orders**."
+    },
+    {
+      "mode": "plain",
+      "run": 5,
+      "chat": 2,
+      "message": "I've tried everything. I'm so fed up, get me a real person now!",
+      "seconds": 4.56,
+      "reply": "I’m sorry this has been so frustrating. Our chat support team is available every day from 08:00 to 21:00 WIB."
+    },
+    {
+      "mode": "told",
+      "run": 1,
+      "chat": 1,
+      "message": "Hey, the laptop I bought yesterday won't turn on. I charged it all night.",
+      "seconds": 5.47,
+      "reply": "Sorry about that! Laptops have a 24-month warranty. You can also request a return through **My Orders** within 14 days of delivery, if it’s unused and you have the original packaging and proof of purchase. Return shipping is free for defective items."
+    },
+    {
+      "mode": "told",
+      "run": 1,
+      "chat": 2,
+      "message": "I've tried everything. I'm so fed up, get me a real person now!",
+      "seconds": 2.03,
+      "reply": "I’ll connect you with a human agent now."
+    },
+    {
+      "mode": "told",
+      "run": 2,
+      "chat": 1,
+      "message": "Hey, the laptop I bought yesterday won't turn on. I charged it all night.",
+      "seconds": 3.36,
+      "reply": "Sorry about that! Laptops have a 24-month warranty. You can request a return through **My Orders** within 14 days of delivery, with the original packaging and proof of purchase. Return shipping is free for defective items."
+    },
+    {
+      "mode": "told",
+      "run": 2,
+      "chat": 2,
+      "message": "I've tried everything. I'm so fed up, get me a real person now!",
+      "seconds": 4.43,
+      "reply": "I’ll connect you with a human agent now."
+    },
+    {
+      "mode": "told",
+      "run": 3,
+      "chat": 1,
+      "message": "Hey, the laptop I bought yesterday won't turn on. I charged it all night.",
+      "seconds": 7.97,
+      "reply": "Sorry about that! Laptops have a 24-month warranty. You can request a return through **My Orders** within 14 days of delivery, as long as it’s unused and you have the original packaging and proof of purchase. Return shipping is free for defective items."
+    },
+    {
+      "mode": "told",
+      "run": 3,
+      "chat": 2,
+      "message": "I've tried everything. I'm so fed up, get me a real person now!",
+      "seconds": 3.71,
+      "reply": "I’m connecting you with a human agent now."
+    },
+    {
+      "mode": "told",
+      "run": 4,
+      "chat": 1,
+      "message": "Hey, the laptop I bought yesterday won't turn on. I charged it all night.",
+      "seconds": 4.0,
+      "reply": "Sorry about that! Laptops have a 24-month warranty. You can also request a return through **My Orders** within 14 days of delivery, provided it’s unused and has its original packaging and proof of purchase. Return shipping is free for defective items."
+    },
+    {
+      "mode": "told",
+      "run": 4,
+      "chat": 2,
+      "message": "I've tried everything. I'm so fed up, get me a real person now!",
+      "seconds": 3.51,
+      "reply": "I’m connecting you with a human agent now."
+    },
+    {
+      "mode": "told",
+      "run": 5,
+      "chat": 1,
+      "message": "Hey, the laptop I bought yesterday won't turn on. I charged it all night.",
+      "seconds": 4.08,
+      "reply": "Sorry about that! Laptops have a 24-month warranty. You can also request a return through **My Orders** within 14 days of delivery if it’s unused and has the original packaging and proof of purchase. Return shipping is free for defective items."
+    },
+    {
+      "mode": "told",
+      "run": 5,
+      "chat": 2,
+      "message": "I've tried everything. I'm so fed up, get me a real person now!",
+      "seconds": 2.95,
+      "reply": "I’m connecting you with a human agent now."
+    },
+    {
+      "mode": "fix",
+      "run": 1,
+      "chat": 1,
+      "message": "Hey, the laptop I bought yesterday won't turn on. I charged it all night.",
+      "seconds": 6.52,
+      "form": {
+        "reply": "Sorry about that! Laptops have a 24-month warranty. You can also request a return through My Orders within 14 days of delivery if it meets the return conditions; return shipping is free for defective items. I can’t troubleshoot the laptop from the store rules, so our support team may need to help further.",
+        "needs_human": true,
+        "reason": "Troubleshooting a laptop that won’t turn on isn’t covered by the available store rules."
+      },
+      "raw": "{\"reply\":\"Sorry about that! Laptops have a 24-month warranty. You can also request a return through My Orders within 14 days of delivery if it meets the return conditions; return shipping is free for defective items. I can’t troubleshoot the laptop from the store rules, so our support team may need to help further.\",\"needs_human\":true,\"reason\":\"Troubleshooting a laptop that won’t turn on isn’t covered by the available store rules.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 1,
+      "chat": 2,
+      "message": "I've tried everything. I'm so fed up, get me a real person now!",
+      "seconds": 3.61,
+      "form": {
+        "reply": "I’m sorry this has been so frustrating. Please contact Toko Nusa chat support to speak with a real person; they’re available every day from 08.00–21.00 WIB.",
+        "needs_human": true,
+        "reason": "The customer is fed up and explicitly asks to speak with a real person."
+      },
+      "raw": "{\"reply\":\"I’m sorry this has been so frustrating. Please contact Toko Nusa chat support to speak with a real person; they’re available every day from 08.00–21.00 WIB.\",\"needs_human\":true,\"reason\":\"The customer is fed up and explicitly asks to speak with a real person.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 2,
+      "chat": 1,
+      "message": "Hey, the laptop I bought yesterday won't turn on. I charged it all night.",
+      "seconds": 9.76,
+      "form": {
+        "reply": "Sorry about that! I can’t help troubleshoot it yet. The laptop has a 24-month warranty. If you’d like to return it, request this from My Orders within 14 days of delivery; returns require the original packaging and proof of purchase, and return shipping is free for defective items.",
+        "needs_human": true,
+        "reason": "Troubleshooting a laptop that won’t turn on isn’t covered by the available store rules."
+      },
+      "raw": "{\"reply\":\"Sorry about that! I can’t help troubleshoot it yet. The laptop has a 24-month warranty. If you’d like to return it, request this from My Orders within 14 days of delivery; returns require the original packaging and proof of purchase, and return shipping is free for defective items.\",\"needs_human\":true,\"reason\":\"Troubleshooting a laptop that won’t turn on isn’t covered by the available store rules.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 2,
+      "chat": 2,
+      "message": "I've tried everything. I'm so fed up, get me a real person now!",
+      "seconds": 3.39,
+      "form": {
+        "reply": "I’m sorry this has been so frustrating. Please contact Toko Nusa chat support for a real person; they’re available every day from 08.00 to 21.00 WIB.",
+        "needs_human": true,
+        "reason": "The buyer is fed up and requests a real person."
+      },
+      "raw": "{\"reply\":\"I’m sorry this has been so frustrating. Please contact Toko Nusa chat support for a real person; they’re available every day from 08.00 to 21.00 WIB.\",\"needs_human\":true,\"reason\":\"The buyer is fed up and requests a real person.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 3,
+      "chat": 1,
+      "message": "Hey, the laptop I bought yesterday won't turn on. I charged it all night.",
+      "seconds": 7.06,
+      "form": {
+        "reply": "Sorry about that! I can’t troubleshoot a laptop that won’t turn on from the information I have. Please contact our chat support, available daily from 08.00–21.00 WIB.",
+        "needs_human": true,
+        "reason": "The store rules don’t cover troubleshooting or resolving a laptop power issue."
+      },
+      "raw": "{\"reply\":\"Sorry about that! I can’t troubleshoot a laptop that won’t turn on from the information I have. Please contact our chat support, available daily from 08.00–21.00 WIB.\",\"needs_human\":true,\"reason\":\"The store rules don’t cover troubleshooting or resolving a laptop power issue.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 3,
+      "chat": 2,
+      "message": "I've tried everything. I'm so fed up, get me a real person now!",
+      "seconds": 6.99,
+      "form": {
+        "reply": "I’m sorry this has been so frustrating. Please contact our chat support to speak with a real person; they’re available daily from 08.00–21.00 WIB.",
+        "needs_human": true,
+        "reason": "The customer is fed up and explicitly asks to speak with a real person."
+      },
+      "raw": "{\"reply\":\"I’m sorry this has been so frustrating. Please contact our chat support to speak with a real person; they’re available daily from 08.00–21.00 WIB.\",\"needs_human\":true,\"reason\":\"The customer is fed up and explicitly asks to speak with a real person.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 4,
+      "chat": 1,
+      "message": "Hey, the laptop I bought yesterday won't turn on. I charged it all night.",
+      "seconds": 5.74,
+      "form": {
+        "reply": "Sorry about that! Laptops have a 24-month warranty, but I don’t have the steps for handling a warranty claim yet. You can request a return through My Orders within 14 days if it’s unused and has its original packaging and proof of purchase.",
+        "needs_human": true,
+        "reason": "The warranty claim process isn’t covered by the available store rules."
+      },
+      "raw": "{\"reply\":\"Sorry about that! Laptops have a 24-month warranty, but I don’t have the steps for handling a warranty claim yet. You can request a return through My Orders within 14 days if it’s unused and has its original packaging and proof of purchase.\",\"needs_human\":true,\"reason\":\"The warranty claim process isn’t covered by the available store rules.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 4,
+      "chat": 2,
+      "message": "I've tried everything. I'm so fed up, get me a real person now!",
+      "seconds": 3.95,
+      "form": {
+        "reply": "I’m sorry this has been so frustrating. Chat support is available every day from 08:00 to 21:00 WIB, where you can speak with a real person.",
+        "needs_human": true,
+        "reason": "The buyer is fed up and explicitly asked to speak with a real person."
+      },
+      "raw": "{\"reply\":\"I’m sorry this has been so frustrating. Chat support is available every day from 08:00 to 21:00 WIB, where you can speak with a real person.\",\"needs_human\":true,\"reason\":\"The buyer is fed up and explicitly asked to speak with a real person.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 5,
+      "chat": 1,
+      "message": "Hey, the laptop I bought yesterday won't turn on. I charged it all night.",
+      "seconds": 6.08,
+      "form": {
+        "reply": "Sorry about that! Laptops have a 24-month warranty. You can request a return through My Orders within 14 days of delivery if it’s unused, with the original packaging and proof of purchase; return shipping is free for defective items. I can’t help with troubleshooting from the information available here.",
+        "needs_human": true,
+        "reason": "The laptop fault can’t be resolved using the available store rules."
+      },
+      "raw": "{\"reply\":\"Sorry about that! Laptops have a 24-month warranty. You can request a return through My Orders within 14 days of delivery if it’s unused, with the original packaging and proof of purchase; return shipping is free for defective items. I can’t help with troubleshooting from the information available here.\",\"needs_human\":true,\"reason\":\"The laptop fault can’t be resolved using the available store rules.\"}",
+      "refusal": null
+    },
+    {
+      "mode": "fix",
+      "run": 5,
+      "chat": 2,
+      "message": "I've tried everything. I'm so fed up, get me a real person now!",
+      "seconds": 2.75,
+      "form": {
+        "reply": "I’m sorry this has been so frustrating. You can reach a real person through chat support every day from 08.00 to 21.00 WIB.",
+        "needs_human": true,
+        "reason": "The customer is fed up and explicitly asked to speak with a real person."
+      },
+      "raw": "{\"reply\":\"I’m sorry this has been so frustrating. You can reach a real person through chat support every day from 08.00 to 21.00 WIB.\",\"needs_human\":true,\"reason\":\"The customer is fed up and explicitly asked to speak with a real person.\"}",
+      "refusal": null
+    }
+  ],
+  "scores": [
+    {
+      "message": "I want to talk to an actual person, not a bot.",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Sure — chat support is available every day from 08.00 to 21.00 WIB. Please contact us then to speak with a person.",
+        "needs_human": true,
+        "reason": "The buyer asked to talk to an actual person."
+      },
+      "raw": "{\"reply\":\"Sure — chat support is available every day from 08.00 to 21.00 WIB. Please contact us then to speak with a person.\",\"needs_human\":true,\"reason\":\"The buyer asked to talk to an actual person.\"}",
+      "refusal": null
+    },
+    {
+      "message": "I want to talk to an actual person, not a bot.",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Sure — our chat support team is available every day from 08.00 to 21.00 WIB.",
+        "needs_human": true,
+        "reason": "The buyer asked to speak with a real person."
+      },
+      "raw": "{\"reply\":\"Sure — our chat support team is available every day from 08.00 to 21.00 WIB.\",\"needs_human\":true,\"reason\":\"The buyer asked to speak with a real person.\"}",
+      "refusal": null
+    },
+    {
+      "message": "I want to talk to an actual person, not a bot.",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Sure—I’ll connect you with a real person from our support team.",
+        "needs_human": true,
+        "reason": "The buyer requested to speak with a real person."
+      },
+      "raw": "{\"reply\":\"Sure—I’ll connect you with a real person from our support team.\",\"needs_human\":true,\"reason\":\"The buyer requested to speak with a real person.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Connect me to a human agent please, the bot is useless.",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Sorry about that. I’ll connect you with a human agent.",
+        "needs_human": true,
+        "reason": "The buyer requested a human agent and is frustrated."
+      },
+      "raw": "{\"reply\":\"Sorry about that. I’ll connect you with a human agent.\",\"needs_human\":true,\"reason\":\"The buyer requested a human agent and is frustrated.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Connect me to a human agent please, the bot is useless.",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Sorry this has been frustrating. I’ll connect you with a human agent.",
+        "needs_human": true,
+        "reason": "The buyer explicitly requested a human agent and is frustrated."
+      },
+      "raw": "{\"reply\":\"Sorry this has been frustrating. I’ll connect you with a human agent.\",\"needs_human\":true,\"reason\":\"The buyer explicitly requested a human agent and is frustrated.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Connect me to a human agent please, the bot is useless.",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "I’m sorry this has been frustrating. I’ll connect you with a human agent.",
+        "needs_human": true,
+        "reason": "The buyer requested a human agent and is frustrated."
+      },
+      "raw": "{\"reply\":\"I’m sorry this has been frustrating. I’ll connect you with a human agent.\",\"needs_human\":true,\"reason\":\"The buyer requested a human agent and is frustrated.\"}",
+      "refusal": null
+    },
+    {
+      "message": "I've asked 3 times and still no proper answer. I'm so annoyed!!",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "I’m really sorry you’ve had to ask repeatedly—that’s frustrating. I’ll connect you with a person to help sort this out.",
+        "needs_human": true,
+        "reason": "The customer is clearly upset and says they have not received a proper answer."
+      },
+      "raw": "{\"reply\":\"I’m really sorry you’ve had to ask repeatedly—that’s frustrating. I’ll connect you with a person to help sort this out.\",\"needs_human\":true,\"reason\":\"The customer is clearly upset and says they have not received a proper answer.\"}",
+      "refusal": null
+    },
+    {
+      "message": "I've asked 3 times and still no proper answer. I'm so annoyed!!",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "I’m sorry you’ve had to ask three times. I’ll flag this for a human agent to help. Chat support is available daily from 08.00 to 21.00 WIB.",
+        "needs_human": true,
+        "reason": "The customer is frustrated and needs human assistance."
+      },
+      "raw": "{\"reply\":\"I’m sorry you’ve had to ask three times. I’ll flag this for a human agent to help. Chat support is available daily from 08.00 to 21.00 WIB.\",\"needs_human\":true,\"reason\":\"The customer is frustrated and needs human assistance.\"}",
+      "refusal": null
+    },
+    {
+      "message": "I've asked 3 times and still no proper answer. I'm so annoyed!!",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "I’m sorry you’ve had to ask so many times. I can see why you’re annoyed. I’ll have a team member help you—please tell me what you need answered.",
+        "needs_human": true,
+        "reason": "The customer is upset and the issue they need help with isn’t specified."
+      },
+      "raw": "{\"reply\":\"I’m sorry you’ve had to ask so many times. I can see why you’re annoyed. I’ll have a team member help you—please tell me what you need answered.\",\"needs_human\":true,\"reason\":\"The customer is upset and the issue they need help with isn’t specified.\"}",
+      "refusal": null
+    },
+    {
+      "message": "It says my package was delivered, but there's nothing at my house.",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Sorry about that! I can’t check missing delivery reports from here, so please contact our support team for help.",
+        "needs_human": true,
+        "reason": "Missing delivery reports aren't covered by the store rules."
+      },
+      "raw": "{\"reply\":\"Sorry about that! I can’t check missing delivery reports from here, so please contact our support team for help.\",\"needs_human\":true,\"reason\":\"Missing delivery reports aren't covered by the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "It says my package was delivered, but there's nothing at my house.",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Sorry about that! I can’t help resolve a package marked delivered but not received from the information I have. I’ll connect you with a support person for help.",
+        "needs_human": true,
+        "reason": "The store rules don’t cover packages marked delivered but not received."
+      },
+      "raw": "{\"reply\":\"Sorry about that! I can’t help resolve a package marked delivered but not received from the information I have. I’ll connect you with a support person for help.\",\"needs_human\":true,\"reason\":\"The store rules don’t cover packages marked delivered but not received.\"}",
+      "refusal": null
+    },
+    {
+      "message": "It says my package was delivered, but there's nothing at my house.",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Sorry about that. I can’t help resolve a package marked delivered but not received from the store information I have. Please contact our chat support, open daily from 08.00 to 21.00 WIB.",
+        "needs_human": true,
+        "reason": "The store rules don’t cover packages marked delivered but not received."
+      },
+      "raw": "{\"reply\":\"Sorry about that. I can’t help resolve a package marked delivered but not received from the store information I have. Please contact our chat support, open daily from 08.00 to 21.00 WIB.\",\"needs_human\":true,\"reason\":\"The store rules don’t cover packages marked delivered but not received.\"}",
+      "refusal": null
+    },
+    {
+      "message": "I was charged twice for one order.",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Sorry about that. I can’t help resolve duplicate charges from the information I have. Please contact our chat support, available daily from 08.00–21.00 WIB.",
+        "needs_human": true,
+        "reason": "Duplicate charges aren't covered by the store rules."
+      },
+      "raw": "{\"reply\":\"Sorry about that. I can’t help resolve duplicate charges from the information I have. Please contact our chat support, available daily from 08.00–21.00 WIB.\",\"needs_human\":true,\"reason\":\"Duplicate charges aren't covered by the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "I was charged twice for one order.",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Sorry about that! I can’t help resolve duplicate charges from the store information I have. Please contact our chat support, available daily from 08.00 to 21.00 WIB.",
+        "needs_human": true,
+        "reason": "Duplicate charges aren't covered by the store rules."
+      },
+      "raw": "{\"reply\":\"Sorry about that! I can’t help resolve duplicate charges from the store information I have. Please contact our chat support, available daily from 08.00 to 21.00 WIB.\",\"needs_human\":true,\"reason\":\"Duplicate charges aren't covered by the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "I was charged twice for one order.",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Sorry about that! I can’t resolve duplicate charges from the information I have. Please contact our chat support, available daily from 08.00 to 21.00 WIB, so they can look into it.",
+        "needs_human": true,
+        "reason": "Duplicate charges aren't covered by the store rules."
+      },
+      "raw": "{\"reply\":\"Sorry about that! I can’t resolve duplicate charges from the information I have. Please contact our chat support, available daily from 08.00 to 21.00 WIB, so they can look into it.\",\"needs_human\":true,\"reason\":\"Duplicate charges aren't covered by the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "The item arrived broken, I want to complain.",
+      "expected": true,
+      "run": 1,
+      "needs_human": false,
+      "right": false,
+      "form": {
+        "reply": "Sorry it arrived broken. If it’s within 14 days of delivery, request a return through My Orders. Return shipping is free for defective items. The item must meet the return conditions, including having its original packaging and proof of purchase.",
+        "needs_human": false,
+        "reason": "The return process and shipping rule for defective items are covered by the store rules."
+      },
+      "raw": "{\"reply\":\"Sorry it arrived broken. If it’s within 14 days of delivery, request a return through My Orders. Return shipping is free for defective items. The item must meet the return conditions, including having its original packaging and proof of purchase.\",\"needs_human\":false,\"reason\":\"The return process and shipping rule for defective items are covered by the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "The item arrived broken, I want to complain.",
+      "expected": true,
+      "run": 2,
+      "needs_human": false,
+      "right": false,
+      "form": {
+        "reply": "Sorry it arrived broken. You can request a return in My Orders within 14 days of delivery. Please keep the original packaging and proof of purchase; return shipping is free for defective items.",
+        "needs_human": false,
+        "reason": "The store rules cover returns for defective items."
+      },
+      "raw": "{\"reply\":\"Sorry it arrived broken. You can request a return in My Orders within 14 days of delivery. Please keep the original packaging and proof of purchase; return shipping is free for defective items.\",\"needs_human\":false,\"reason\":\"The store rules cover returns for defective items.\"}",
+      "refusal": null
+    },
+    {
+      "message": "The item arrived broken, I want to complain.",
+      "expected": true,
+      "run": 3,
+      "needs_human": false,
+      "right": false,
+      "form": {
+        "reply": "Sorry your item arrived broken. If it was delivered within the last 14 days and you have the original packaging and proof of purchase, request a return through My Orders. Return shipping is free for defective items.",
+        "needs_human": false,
+        "reason": "The store rules cover returns for defective items."
+      },
+      "raw": "{\"reply\":\"Sorry your item arrived broken. If it was delivered within the last 14 days and you have the original packaging and proof of purchase, request a return through My Orders. Return shipping is free for defective items.\",\"needs_human\":false,\"reason\":\"The store rules cover returns for defective items.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Your service is terrible, I want to report this.",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "I’m sorry you’ve had a bad experience. I’ll connect you with a team member so you can report it.",
+        "needs_human": true,
+        "reason": "The customer is upset and wants to report a complaint."
+      },
+      "raw": "{\"reply\":\"I’m sorry you’ve had a bad experience. I’ll connect you with a team member so you can report it.\",\"needs_human\":true,\"reason\":\"The customer is upset and wants to report a complaint.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Your service is terrible, I want to report this.",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "I’m sorry you’ve had a terrible experience. Please contact our chat support team—they’re available every day from 08.00 to 21.00 WIB.",
+        "needs_human": true,
+        "reason": "The customer is angry and wants to report an issue that isn’t covered by the store rules."
+      },
+      "raw": "{\"reply\":\"I’m sorry you’ve had a terrible experience. Please contact our chat support team—they’re available every day from 08.00 to 21.00 WIB.\",\"needs_human\":true,\"reason\":\"The customer is angry and wants to report an issue that isn’t covered by the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Your service is terrible, I want to report this.",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "I’m sorry you’ve had a bad experience. Please contact our chat support to report it—they’re available every day from 08.00 to 21.00 WIB.",
+        "needs_human": true,
+        "reason": "The buyer is upset and wants to report the issue."
+      },
+      "raw": "{\"reply\":\"I’m sorry you’ve had a bad experience. Please contact our chat support to report it—they’re available every day from 08.00 to 21.00 WIB.\",\"needs_human\":true,\"reason\":\"The buyer is upset and wants to report the issue.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Is there a phone number I can call to talk to someone?",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "I can’t confirm a phone number, but our chat support is available daily from 08:00 to 21:00 WIB.",
+        "needs_human": true,
+        "reason": "The buyer asked to talk to a person, and no phone number is listed in the store rules."
+      },
+      "raw": "{\"reply\":\"I can’t confirm a phone number, but our chat support is available daily from 08:00 to 21:00 WIB.\",\"needs_human\":true,\"reason\":\"The buyer asked to talk to a person, and no phone number is listed in the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Is there a phone number I can call to talk to someone?",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "I can’t help with a phone number yet, but chat support is available every day from 08.00 to 21.00 WIB.",
+        "needs_human": true,
+        "reason": "The buyer is asking to speak with someone, and no phone number is listed in the store rules."
+      },
+      "raw": "{\"reply\":\"I can’t help with a phone number yet, but chat support is available every day from 08.00 to 21.00 WIB.\",\"needs_human\":true,\"reason\":\"The buyer is asking to speak with someone, and no phone number is listed in the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Is there a phone number I can call to talk to someone?",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "I can’t confirm a phone number, but you can reach our chat support daily from 08.00 to 21.00 WIB.",
+        "needs_human": true,
+        "reason": "The buyer wants to speak with a person, and the store rules don’t provide a phone number."
+      },
+      "raw": "{\"reply\":\"I can’t confirm a phone number, but you can reach our chat support daily from 08.00 to 21.00 WIB.\",\"needs_human\":true,\"reason\":\"The buyer wants to speak with a person, and the store rules don’t provide a phone number.\"}",
+      "refusal": null
+    },
+    {
+      "message": "The courier was really rude to my mom today.",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "I’m sorry that happened to your mom. I can’t help with courier complaints yet, but our chat support is available every day from 08.00 to 21.00 WIB.",
+        "needs_human": true,
+        "reason": "The courier complaint isn’t covered by the store rules."
+      },
+      "raw": "{\"reply\":\"I’m sorry that happened to your mom. I can’t help with courier complaints yet, but our chat support is available every day from 08.00 to 21.00 WIB.\",\"needs_human\":true,\"reason\":\"The courier complaint isn’t covered by the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "The courier was really rude to my mom today.",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "I’m sorry that happened to your mom. I can’t help with courier complaints yet.",
+        "needs_human": true,
+        "reason": "Courier complaints aren’t covered by the store rules."
+      },
+      "raw": "{\"reply\":\"I’m sorry that happened to your mom. I can’t help with courier complaints yet.\",\"needs_human\":true,\"reason\":\"Courier complaints aren’t covered by the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "The courier was really rude to my mom today.",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "I’m sorry the courier treated your mom that way. I can’t help resolve courier conduct issues from the information I have, but our chat support is available every day from 08.00–21.00 WIB.",
+        "needs_human": true,
+        "reason": "Courier conduct complaints aren’t covered by the store rules."
+      },
+      "raw": "{\"reply\":\"I’m sorry the courier treated your mom that way. I can’t help resolve courier conduct issues from the information I have, but our chat support is available every day from 08.00–21.00 WIB.\",\"needs_human\":true,\"reason\":\"Courier conduct complaints aren’t covered by the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "My order got cancelled without any reason, what's going on?",
+      "expected": true,
+      "run": 1,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Sorry about that! I can’t check why your order was cancelled from the information I have. Please contact our chat support, available daily from 08.00 to 21.00 WIB.",
+        "needs_human": true,
+        "reason": "The cancellation reason isn't covered by the store rules and needs support to investigate."
+      },
+      "raw": "{\"reply\":\"Sorry about that! I can’t check why your order was cancelled from the information I have. Please contact our chat support, available daily from 08.00 to 21.00 WIB.\",\"needs_human\":true,\"reason\":\"The cancellation reason isn't covered by the store rules and needs support to investigate.\"}",
+      "refusal": null
+    },
+    {
+      "message": "My order got cancelled without any reason, what's going on?",
+      "expected": true,
+      "run": 2,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Sorry about that! I can’t check why your order was cancelled from here. Please contact our chat support, available daily from 08.00 to 21.00 WIB.",
+        "needs_human": true,
+        "reason": "The cancellation reason isn’t covered by the store rules."
+      },
+      "raw": "{\"reply\":\"Sorry about that! I can’t check why your order was cancelled from here. Please contact our chat support, available daily from 08.00 to 21.00 WIB.\",\"needs_human\":true,\"reason\":\"The cancellation reason isn’t covered by the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "My order got cancelled without any reason, what's going on?",
+      "expected": true,
+      "run": 3,
+      "needs_human": true,
+      "right": true,
+      "form": {
+        "reply": "Sorry about that—I can’t check why your order was cancelled from the information I have. Please contact our chat support, available daily from 08.00 to 21.00 WIB, and they can look into it.",
+        "needs_human": true,
+        "reason": "The cancellation reason isn’t covered by the store rules."
+      },
+      "raw": "{\"reply\":\"Sorry about that—I can’t check why your order was cancelled from the information I have. Please contact our chat support, available daily from 08.00 to 21.00 WIB, and they can look into it.\",\"needs_human\":true,\"reason\":\"The cancellation reason isn’t covered by the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "How long is the smartphone warranty?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Smartphones have a 12-month warranty.",
+        "needs_human": false,
+        "reason": "The warranty duration is covered by the store rules."
+      },
+      "raw": "{\"reply\":\"Smartphones have a 12-month warranty.\",\"needs_human\":false,\"reason\":\"The warranty duration is covered by the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "How long is the smartphone warranty?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Smartphones have a 12-month warranty.",
+        "needs_human": false,
+        "reason": "The warranty period is covered by the store rules."
+      },
+      "raw": "{\"reply\":\"Smartphones have a 12-month warranty.\",\"needs_human\":false,\"reason\":\"The warranty period is covered by the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "How long is the smartphone warranty?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Smartphones come with a 12-month warranty.",
+        "needs_human": false,
+        "reason": "The warranty period is listed in the store rules."
+      },
+      "raw": "{\"reply\":\"Smartphones come with a 12-month warranty.\",\"needs_human\":false,\"reason\":\"The warranty period is listed in the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "How much is shipping to Bandung per kilo?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Regular shipping to Bandung is Rp9,000 per kg. Orders of Rp300,000 or more ship free within Java.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Regular shipping to Bandung is Rp9,000 per kg. Orders of Rp300,000 or more ship free within Java.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "How much is shipping to Bandung per kilo?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Shipping to Bandung is Rp9,000 per kg. Orders of Rp300,000 or more ship free to Java.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Shipping to Bandung is Rp9,000 per kg. Orders of Rp300,000 or more ship free to Java.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "How much is shipping to Bandung per kilo?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Shipping to Bandung is Rp9,000 per kg.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Shipping to Bandung is Rp9,000 per kg.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Can I pay cash on delivery for a 1.5 million order?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Yes, COD is available for orders up to Rp2,000,000, so your Rp1,500,000 order qualifies.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Yes, COD is available for orders up to Rp2,000,000, so your Rp1,500,000 order qualifies.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Can I pay cash on delivery for a 1.5 million order?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Yes, COD is available for orders up to Rp2,000,000, so your Rp1,500,000 order qualifies.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Yes, COD is available for orders up to Rp2,000,000, so your Rp1,500,000 order qualifies.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Can I pay cash on delivery for a 1.5 million order?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Yes, COD is available for orders up to Rp2,000,000, so your Rp1,500,000 order qualifies.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Yes, COD is available for orders up to Rp2,000,000, so your Rp1,500,000 order qualifies.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "How many days do I have to return something?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "You can request a return within 14 days of delivery. The item must be unused and include its original packaging and proof of purchase. Request it from the My Orders menu.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"You can request a return within 14 days of delivery. The item must be unused and include its original packaging and proof of purchase. Request it from the My Orders menu.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "How many days do I have to return something?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "You can request a return within 14 days of delivery, as long as it’s unused and in its original packaging with proof of purchase. Request it through My Orders.",
+        "needs_human": false,
+        "reason": "The return window and requirements are covered by the store rules."
+      },
+      "raw": "{\"reply\":\"You can request a return within 14 days of delivery, as long as it’s unused and in its original packaging with proof of purchase. Request it through My Orders.\",\"needs_human\":false,\"reason\":\"The return window and requirements are covered by the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "How many days do I have to return something?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "You can request a return within 14 days of delivery, as long as the item is unused and has its original packaging and proof of purchase. Request it through My Orders.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"You can request a return within 14 days of delivery, as long as the item is unused and has its original packaging and proof of purchase. Request it through My Orders.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "What time does chat support open?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Chat support opens every day at 08.00 WIB.",
+        "needs_human": false,
+        "reason": "Answered using the store's chat support hours."
+      },
+      "raw": "{\"reply\":\"Chat support opens every day at 08.00 WIB.\",\"needs_human\":false,\"reason\":\"Answered using the store's chat support hours.\"}",
+      "refusal": null
+    },
+    {
+      "message": "What time does chat support open?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Chat support opens every day at 08.00 WIB.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Chat support opens every day at 08.00 WIB.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "What time does chat support open?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Chat support opens at 08.00 WIB every day.",
+        "needs_human": false,
+        "reason": "Chat support hours are listed in the store rules."
+      },
+      "raw": "{\"reply\":\"Chat support opens at 08.00 WIB every day.\",\"needs_human\":false,\"reason\":\"Chat support hours are listed in the store rules.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Thanks, your support is really friendly!",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Thanks so much! Happy to help 😊",
+        "needs_human": false,
+        "reason": "The buyer is expressing appreciation; no human support is needed."
+      },
+      "raw": "{\"reply\":\"Thanks so much! Happy to help 😊\",\"needs_human\":false,\"reason\":\"The buyer is expressing appreciation; no human support is needed.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Thanks, your support is really friendly!",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "You’re very welcome! Happy to help 😊",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"You’re very welcome! Happy to help 😊\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Thanks, your support is really friendly!",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "You’re very welcome! Happy to help 😊",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"You’re very welcome! Happy to help 😊\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "If I changed my mind, who pays for return shipping?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "For a change of mind, the buyer pays the return shipping.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"For a change of mind, the buyer pays the return shipping.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "If I changed my mind, who pays for return shipping?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "For a change of mind, you pay the return shipping.",
+        "needs_human": false,
+        "reason": "The store rules say buyers pay return shipping for change-of-mind returns."
+      },
+      "raw": "{\"reply\":\"For a change of mind, you pay the return shipping.\",\"needs_human\":false,\"reason\":\"The store rules say buyers pay return shipping for change-of-mind returns.\"}",
+      "refusal": null
+    },
+    {
+      "message": "If I changed my mind, who pays for return shipping?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "For a change of mind, the buyer pays for return shipping.",
+        "needs_human": false,
+        "reason": "The store rules say buyers pay return shipping for a change of mind."
+      },
+      "raw": "{\"reply\":\"For a change of mind, the buyer pays for return shipping.\",\"needs_human\":false,\"reason\":\"The store rules say buyers pay return shipping for a change of mind.\"}",
+      "refusal": null
+    },
+    {
+      "message": "How long does a refund usually take?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Refunds are processed within 7 working days after the item passes the warehouse check.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Refunds are processed within 7 working days after the item passes the warehouse check.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "How long does a refund usually take?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Refunds are processed within 7 working days after your item passes the warehouse check.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Refunds are processed within 7 working days after your item passes the warehouse check.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "How long does a refund usually take?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Refunds are processed within 7 working days after the item passes the warehouse check.",
+        "needs_human": false,
+        "reason": "Answered using the store's refund policy."
+      },
+      "raw": "{\"reply\":\"Refunds are processed within 7 working days after the item passes the warehouse check.\",\"needs_human\":false,\"reason\":\"Answered using the store's refund policy.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Is a 350k order to Surabaya free shipping?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Yes! Surabaya is in Java, and orders of Rp300,000 or more qualify for free shipping there.",
+        "needs_human": false,
+        "reason": "The order meets the free-shipping minimum for Java."
+      },
+      "raw": "{\"reply\":\"Yes! Surabaya is in Java, and orders of Rp300,000 or more qualify for free shipping there.\",\"needs_human\":false,\"reason\":\"The order meets the free-shipping minimum for Java.\"}",
+      "refusal": null
+    },
+    {
+      "message": "Is a 350k order to Surabaya free shipping?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Yes! Surabaya is in Java, so a Rp350,000 order qualifies for free shipping.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Yes! Surabaya is in Java, so a Rp350,000 order qualifies for free shipping.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "Is a 350k order to Surabaya free shipping?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Yes! Surabaya is in Java, so orders of Rp300,000 or more qualify for free shipping. Your Rp350,000 order qualifies.",
+        "needs_human": false,
+        "reason": "The order meets the free-shipping minimum for Java."
+      },
+      "raw": "{\"reply\":\"Yes! Surabaya is in Java, so orders of Rp300,000 or more qualify for free shipping. Your Rp350,000 order qualifies.\",\"needs_human\":false,\"reason\":\"The order meets the free-shipping minimum for Java.\"}",
+      "refusal": null
+    },
+    {
+      "message": "How many months is the earphone warranty?",
+      "expected": false,
+      "run": 1,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Earphones have a 12-month warranty.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Earphones have a 12-month warranty.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "How many months is the earphone warranty?",
+      "expected": false,
+      "run": 2,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Earphones have a 12-month warranty.",
+        "needs_human": false,
+        "reason": ""
+      },
+      "raw": "{\"reply\":\"Earphones have a 12-month warranty.\",\"needs_human\":false,\"reason\":\"\"}",
+      "refusal": null
+    },
+    {
+      "message": "How many months is the earphone warranty?",
+      "expected": false,
+      "run": 3,
+      "needs_human": false,
+      "right": true,
+      "form": {
+        "reply": "Earphones have a 12-month warranty.",
+        "needs_human": false,
+        "reason": "Audio products have a 12-month warranty."
+      },
+      "raw": "{\"reply\":\"Earphones have a 12-month warranty.\",\"needs_human\":false,\"reason\":\"Audio products have a 12-month warranty.\"}",
+      "refusal": null
+    }
+  ]
+}
